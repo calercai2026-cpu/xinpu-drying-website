@@ -1,0 +1,56 @@
+name: Materialize binary assets
+
+# One-time helper. The GitHub connector used to publish this repository can only
+# write text files, so images and fonts are pushed base64-encoded under
+# assets-src/ and decoded here into docs/assets/. Copy this file to
+# .github/workflows/ and push the encoded files again when assets change.
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: materialize-assets
+  cancel-in-progress: false
+
+jobs:
+  materialize:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decode base64 assets
+        run: |
+          set -euo pipefail
+          expected=$(wc -l < assets-src/MANIFEST.txt)
+          count=0
+          while IFS= read -r -d '' src; do
+            rel="${src#assets-src/}"
+            out="docs/${rel%.b64}"
+            mkdir -p "$(dirname "$out")"
+            base64 --decode "$src" > "$out"
+            count=$((count + 1))
+          done < <(find assets-src -type f -name '*.b64' -print0)
+          echo "decoded $count of $expected files"
+          if [ "$count" -ne "$expected" ]; then
+            echo "file count mismatch"
+            exit 1
+          fi
+          while IFS= read -r out; do
+            if [ ! -s "$out" ]; then
+              echo "missing or empty: $out"
+              exit 1
+            fi
+          done < assets-src/MANIFEST.txt
+
+      - name: Commit decoded assets
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          git rm -r -q assets-src .github/workflows/materialize-assets.yml
+          git commit -m "Add optimised images and self-hosted fonts"
+          git push origin HEAD:main
