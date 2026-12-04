@@ -1,6 +1,6 @@
 # Xinpu Drying - English website (static HTML)
 
-English website of **Jiangsu Xinpu Drying Engineering Technology Co., Ltd.** (江苏鑫普干燥工程科技有限公司), a manufacturer of drying and calcination equipment. The site is published with GitHub Pages from the `docs/` folder.
+English website of **Jiangsu Xinpu Drying Engineering Technology Co., Ltd.** (江苏鑫普干燥工程科技有限公司), a manufacturer of drying and calcination equipment. The site is published with GitHub Pages.
 
 - Live site: <https://calercai2026-cpu.github.io/xinpu-drying-website/>
 - Chinese site: <https://www.jsxpdrying.com/>
@@ -22,12 +22,13 @@ Machine-readable files in `docs/`:
 ## Repository layout
 
 ```
-docs/                 published site (GitHub Pages)
+docs/                 the site (HTML, CSS, JS, fonts, images)
   index.html          home page
   about/ products/ solutions/ news/ service/ contact/
   404.html            not-found page
   *.html              redirects from the old URLs of en.jsxpdrying.com
   assets/css/js/fonts/img
+assets-src/           base64-encoded copies of docs/assets/img and docs/assets/fonts
 src/                  static site generator and content
   build.py            entry point: writes every page into docs/
   lib.py              layout shell, navigation, cards, JSON-LD
@@ -38,7 +39,20 @@ tools/
   build_content.py    converts the crawled source pages into src/content/*.json
   optimize_media.py   converts the source images to WebP and writes media.json
   check_site.py       validates links, assets, titles, H1 and JSON-LD in docs/
+  deploy-pages.workflow.yml   copy of the publishing workflow
+.github/workflows/deploy-pages.yml
 ```
+
+## How the site is published
+
+Settings -> Pages -> Source: **GitHub Actions**. Every push to `main` runs `.github/workflows/deploy-pages.yml`:
+
+1. `assets-src/*.b64` are decoded into `docs/assets/...` (skipped once the files are committed in `docs/`).
+2. `python3 tools/check_site.py` validates the site.
+3. If GitHub Actions may write to the repository, the decoded images and fonts are committed to `docs/` and `assets-src/` is removed. With the default read-only setting this step is skipped and the encoded sources stay in the repository.
+4. The contents of `docs/` are uploaded and deployed to GitHub Pages.
+
+The encoded copies exist because the GitHub connector used to publish this repository can only write text files.
 
 ## Rebuild
 
@@ -71,6 +85,7 @@ The form on the contact page opens the visitor's email program with the inquiry 
 
 ## 维护说明（中文）
 
-- 站点是纯静态 HTML，发布目录为 `docs/`，在 GitHub 仓库 Settings -> Pages 选择 “Deploy from a branch”，分支 `main`、目录 `/docs`。
-- 修改内容：编辑 `src/content/*.json` 后运行 `python3 src/build.py`。
+- 站点是纯静态 HTML，发布目录为 `docs/`，通过 GitHub Actions 发布：仓库 Settings -> Pages -> Source 选择 “GitHub Actions”。
+- 图片和字体在仓库里以 base64 文本保存在 `assets-src/`（发布工具只能写文本文件），工作流发布前会先解码到 `docs/assets/`。
+- 修改内容：编辑 `src/content/*.json` 后运行 `python3 src/build.py`，再提交 `docs/`。
 - 更换域名：修改 `src/content/site.json` 的 `base_url` 后重新构建。
