@@ -1,0 +1,131 @@
+{
+  "base_url": "https://calercai2026-cpu.github.io/xinpu-drying-website",
+  "name": "Jiangsu Xinpu Drying Engineering Technology Co., Ltd.",
+  "short_name": "Xinpu Drying",
+  "cn_name": "江苏鑫普干燥工程科技有限公司",
+  "cn_site": "https://www.jsxpdrying.com/",
+  "tagline": "Drying & Calcination Equipment Manufacturer",
+  "description": "As a drying and calcination equipment manufacturer, Jiangsu Xinpu Drying Engineering Technology Co., Ltd. focuses on the R&D and manufacturing of lithium battery calcination equipment, and supplies drying and calcination equipment such as spray dryers, flash dryers, rotary calcination furnaces and catalyst calcination furnaces, serving the lithium battery, catalyst, fluorochemical and environmental protection industries. Customization is supported.",
+  "keywords": "drying and calcination equipment manufacturer, lithium battery calcination equipment, spray dryer, flash dryer, rotary calcination furnace, catalyst calcination furnace, rotary kiln, closed-loop dryer",
+  "contact": {
+    "phone_display": "+86 133 3788 6008",
+    "phone_href": "+8613337886008",
+    "person": "Manager Wang",
+    "emails": ["info@jsxpdrying.com", "xpdrying@163.com", "caler.cai@jsxpdrying.com"],
+    "sales_email": "caler.cai@jsxpdrying.com",
+    "office": "20th Floor, Building 2, Bubugao Plaza, Wujin District, Changzhou City, Jiangsu, China",
+    "factory": "Langxi Industrial Park, Jiangsu-Anhui Economic Cooperation Zone, Anhui, China",
+    "office_map": "https://www.google.com/maps/search/?api=1&query=Bubugao+Plaza+Wujin+District+Changzhou",
+    "factory_map": "https://www.google.com/maps/search/?api=1&query=Langxi+Industrial+Park+Anhui"
+  },
+  "hero": {
+    "slides": [
+      {
+        "image": "https://img03.71360.com/w3/6p80ex/20260902/9aeb1fe08ca477f79869e277f0cbac71.jpg",
+        "title": "Drying & Calcination Equipment Manufacturer",
+        "caption": "20+ years of industry experience, continuously providing customers with competitive solutions.",
+        "alt": "Xinpu Drying manufacturing base in Langxi Industrial Park, Anhui, China"
+      },
+      {
+        "image": "https://img03.71360.com/w3/6p80ex/20260902/bd5f733e01874d4302165f489ec72622.jpg",
+        "title": "Lithium Battery Calcination Equipment & Spray Dryers",
+        "caption": "Focus on drying and roasting equipment solutions.",
+        "alt": "Rotary kiln and drying equipment in the Xinpu Drying workshop"
+      },
+      {
+        "image": "https://img03.71360.com/w3/6p80ex/20260902/f0ce7c89bd70751a9742b7c4b4492d0a.jpg",
+        "title": "Rotary Calcination Furnace",
+        "caption": "Continuous rotary kilns for lithium battery materials, catalysts and environmental applications.",
+        "alt": "Rotary calcination furnace installed on site"
+      }
+    ]
+  },
+  "stats": [
+    {"value": "20+", "unit": "years", "label": "Industry experience"},
+    {"value": "268", "unit": "mu", "label": "Production base (17.9 ha)"},
+    {"value": "85,000", "unit": "m²", "label": "Workshop area"},
+    {"value": "200+", "unit": "sets", "label": "Manufacturing & testing equipment"}
+  ],
+  "about_stats": [
+    {"value": "25.8", "unit": "M RMB", "label": "Registered capital"},
+    {"value": "200+", "unit": "", "label": "Employees"},
+    {"value": "32", "unit": "", "label": "Technical R&D personnel"},
+    {"value": "8", "unit": "", "label": "Senior engineers"},
+    {"value": "85,000+", "unit": "m²", "label": "Workshop area"},
+    {"value": "45,000+", "unit": "m²", "label": "Heavy-duty workshop"},
+    {"value": "20+", "unit": "", "label": "Overhead cranes (100 t / 50 t)"},
+    {"value": "200+", "unit": "sets", "label": "Precision manufacturing & monitoring equipment"}
+  ],
+  "advantages": [
+    {
+      "icon": "experience",
+      "title": "Industry experience",
+      "text": "A manufacturer integrating design, manufacturing, R&D and service of drying and calcination equipment, with single-line capacities up to 100,000 t/y."
+    },
+    {
+      "icon": "team",
+      "title": "Strong team",
+      "text": "Over 200 employees, including 32 technical R&D personnel and 8 senior engineers with decades of experience in drying and calcination."
+    },
+    {
+      "icon": "certificate",
+      "title": "Certifications & honors",
+      "text": "Class A2 pressure vessel manufacturing license, ASME certification, ISO 9001, ISO 14001 and ISO 45001 management systems, and national high-tech enterprise status."
+    },
+    {
+      "icon": "service",
+      "title": "After-sales service",
+      "text": "Pilot-scale facilities for customer material trials, plus installation, commissioning, operator training and long-term technical support."
+    }
+  ],
+  "process": [
+    {"step": "01", "title": "Customer requirements", "text": "Share your material, capacity, moisture and temperature targets."},
+    {"step": "02", "title": "Site assessment", "text": "Our engineers review your site, utilities and layout constraints."},
+    {"step": "03", "title": "Engineering design", "text": "Process flow, equipment sizing and 3D layout are prepared for your approval."},
+    {"step": "04", "title": "Project execution", "text": "Fabrication is scheduled in our 85,000 m² workshops with in-house heavy lifting."},
+    {"step": "05", "title": "Manufacturing & installation", "text": "Equipment is delivered, installed and commissioned on site."},
+    {"step": "06", "title": "After-sales support", "text": "Operator training, spare parts and long-term technical service."}
+  ],
+  "faq": [
+    {
+      "q": "What equipment does Xinpu Drying manufacture?",
+      "a": "Spray dryers (centrifugal, pressure and airflow), rotary flash dryers, rotary drum dryers, belt dryers, paddle dryers, fluidized bed dryers, hot air ovens, rotary kilns, mesh-belt calcination furnaces, closed-loop drying systems, combustion equipment and auxiliary equipment such as bag filters, hot air furnaces and radiators."
+    },
+    {
+      "q": "Which industries do you serve?",
+      "a": "Lithium battery materials, catalysts, fluorochemicals, environmental protection, chemicals, pharmaceuticals and food. Typical applications include lithium iron phosphate, ferric phosphate, lithium carbonate, SCR and petrochemical catalysts, molecular sieves, PVDF, PTFE, oily sludge and waste salt."
+    },
+    {
+      "q": "Can the equipment be customized to our material and capacity?",
+      "a": "Yes. Equipment is engineered to order according to your material, working conditions and capacity. Non-standard drying and calcination equipment is a core part of our business, and our lab is equipped with pilot-scale facilities for customer material trials before the line is designed."
+    },
+    {
+      "q": "What certifications does the company hold?",
+      "a": "Jiangsu Xinpu Drying holds a Class A2 pressure vessel manufacturing license and is ASME certified. Its management systems are certified to ISO 9001, ISO 14001 and ISO 45001, and the company is a national high-tech enterprise."
+    },
+    {
+      "q": "Where is your factory and how large is it?",
+      "a": "The production base is in Langxi Industrial Park, Jiangsu-Anhui Economic Cooperation Zone, about one hour's drive from Changzhou and Nanjing. It covers 268 mu (about 17.9 hectares) with over 85,000 m² of workshops, including more than 45,000 m² of heavy-duty workshop, and more than 20 overhead cranes rated at 100 t and 50 t."
+    },
+    {
+      "q": "Do you provide installation, commissioning and training?",
+      "a": "Yes. We deliver equipment, carry out installation, commissioning and no-load operation checks, train operators and provide ongoing technical services. Our after-sales service is certified to GB/T 27922-2011 with a five-star rating."
+    },
+    {
+      "q": "How large are the lines you have built?",
+      "a": "We have delivered spray drying towers up to 18 m in diameter and lines with a single-line annual capacity of 100,000 tons of lithium iron phosphate black powder, as well as 45,000 t/y ferric phosphate flash drying and rotary kiln lines."
+    },
+    {
+      "q": "How do I request a quotation?",
+      "a": "Send us the material, required capacity, inlet and outlet moisture, heat source and any site constraints through the inquiry form, by email or by phone. Manager Wang will get back to you with a technical proposal and quotation."
+    }
+  ],
+  "certifications": [
+    "Class A2 pressure vessel manufacturing license",
+    "ASME certification",
+    "ISO 9001 quality management system",
+    "ISO 14001 environmental management system",
+    "ISO 45001 occupational health and safety management system",
+    "National high-tech enterprise"
+  ]
+}
