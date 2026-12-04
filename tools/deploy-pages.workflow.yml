@@ -1,0 +1,79 @@
+name: Deploy site to GitHub Pages
+
+# Images and fonts are stored base64-encoded under assets-src/ because the
+# GitHub connector that publishes this repository can only write text files.
+# This workflow decodes them into docs/ and publishes the site. When GitHub
+# Actions is allowed to write, the decoded files are also committed to docs/.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decode base64 assets into docs/
+        if: hashFiles('assets-src/MANIFEST.txt') != ''
+        run: |
+          set -euo pipefail
+          expected=$(wc -l < assets-src/MANIFEST.txt)
+          count=0
+          while IFS= read -r -d '' src; do
+            out="docs/${src#assets-src/}"
+            out="${out%.b64}"
+            mkdir -p "$(dirname "$out")"
+            base64 -d "$src" > "$out"
+            count=$((count + 1))
+          done < <(find assets-src -type f -name '*.b64' -print0)
+          echo "decoded $count of $expected files"
+          test "$count" -eq "$expected"
+
+      - name: Validate the site
+        run: python3 tools/check_site.py
+
+      - name: Commit decoded assets
+        id: commit
+        if: hashFiles('assets-src/MANIFEST.txt') != ''
+        continue-on-error: true
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A docs
+          git rm -r -q assets-src
+          git commit -m "Add optimised images and self-hosted fonts"
+          git push origin HEAD:main
+
+      - name: Explain a skipped commit
+        if: steps.commit.outcome == 'failure'
+        run: echo "::notice::GitHub Actions is not allowed to write to this repository. The encoded sources stay in assets-src/ and the decoded images are published with the Pages artifact."
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
