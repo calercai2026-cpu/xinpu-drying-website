@@ -269,3 +269,4 @@ docs/assets/img/xinpu-drying-rotary-kiln-equipment-delivery-for-ferric-phosphate
 docs/assets/img/xinpu-drying-rotary-kiln-equipment-delivery-for-ferric-phosphate.webp
 docs/assets/img/company-profile-front-desk.jpg
 docs/assets/img/auxiliary-equipment-dust-collector.jpg
+docs/assets/img/auxiliary-equipment-finned-radiator.jpg
