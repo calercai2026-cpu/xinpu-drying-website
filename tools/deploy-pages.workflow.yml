@@ -32,8 +32,9 @@ jobs:
           set -euo pipefail
           count=0
           while IFS= read -r -d '' src; do
-            out="docs/${src#assets-src/}"
-            out="${out%.b64}"
+            rel="${src#assets-src/}"
+            rel="${rel#docs/}"
+            out="docs/${rel%.b64}"
             mkdir -p "$(dirname "$out")"
             base64 -d "$src" > "$out"
             count=$((count + 1))
