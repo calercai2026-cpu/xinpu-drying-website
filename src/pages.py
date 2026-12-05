@@ -389,14 +389,17 @@ def products_index():
         section_head('Index', 'All products', 'Every product page includes the working principle, performance characteristics, applications and technical specifications.'),
         ''.join(index_blocks),
         cta_band(root))
+    ordered_items = [PRODUCT_BY_SLUG[s]
+                     for c in products['categories']
+                     for s in c['products']]
     item_list = {
         '@type': 'ItemList',
         'name': 'Drying and calcination equipment',
-        'numberOfItems': len(products['items']),
+        'numberOfItems': len(ordered_items),
         'itemListElement': [
             {'@type': 'ListItem', 'position': i + 1, 'name': p['title'],
              'url': abs_url('products/%s/%s/' % (p['category'], p['slug']))}
-            for i, p in enumerate(products['items'])],
+            for i, p in enumerate(ordered_items)],
     }
     return layout(title='Drying & Calcination Equipment | Products | Xinpu Drying',
                   description='Spray dryers, flash dryers, rotary kilns, mesh-belt calcination furnaces, closed-loop drying systems, combustion and auxiliary equipment from Jiangsu Xinpu Drying.',
