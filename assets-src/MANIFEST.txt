@@ -268,3 +268,4 @@ docs/assets/img/xinpu-drying-delivered-a-large-scale-lithium-iron-phosphate-spra
 docs/assets/img/xinpu-drying-rotary-kiln-equipment-delivery-for-ferric-phosphate-card.webp
 docs/assets/img/xinpu-drying-rotary-kiln-equipment-delivery-for-ferric-phosphate.webp
 docs/assets/img/company-profile-front-desk.jpg
+docs/assets/img/auxiliary-equipment-dust-collector.jpg
