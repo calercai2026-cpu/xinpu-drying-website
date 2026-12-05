@@ -1077,4 +1077,10 @@
   "main": "assets/img/hydrogenation-catalyst-spray-drying-rotary-kiln-line-fig-1.webp",
   "w": 1200
  }
-}
+ ,
+ "assets/img/auxiliary-equipment-finned-radiator.jpg": {
+  "card": "assets/img/auxiliary-equipment-finned-radiator.jpg",
+  "h": 853,
+  "main": "assets/img/auxiliary-equipment-finned-radiator.jpg",
+  "w": 1280
+ }}
