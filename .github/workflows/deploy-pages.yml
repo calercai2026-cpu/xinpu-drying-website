@@ -1,0 +1,72 @@
+name: Build and deploy the site
+
+# The images and fonts are stored base64-encoded under assets-src/ because the
+# GitHub connector that publishes this repository can only write text files.
+# Every push to main decodes the assets, rebuilds the site from src/content
+# and publishes docs/ to GitHub Pages. Adding content is therefore just a
+# commit: edit src/content/*.json (or run tools/add_content.py) and push.
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Decode the encoded assets into docs/
+        if: hashFiles('assets-src/MANIFEST.txt') != ''
+        run: |
+          set -euo pipefail
+          count=0
+          while IFS= read -r -d '' src; do
+            rel="${src#assets-src/}"
+            rel="${rel#docs/}"
+            out="docs/${rel%.b64}"
+            mkdir -p "$(dirname "$out")"
+            base64 -d "$src" > "$out"
+            count=$((count + 1))
+          done < <(find assets-src -type f -name '*.b64' -print0)
+          echo "decoded $count assets"
+          while IFS= read -r out; do
+            if [ ! -s "$out" ]; then
+              echo "missing or empty asset: $out"
+              exit 1
+            fi
+          done < assets-src/MANIFEST.txt
+
+      - name: Build the site
+        run: python3 src/build.py
+
+      - name: Validate the site
+        run: python3 tools/check_site.py
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: docs
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
