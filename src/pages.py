@@ -67,15 +67,11 @@ def home():
         % (' is-active' if n == 0 else '',
            img_tag(root, equipment[i]['image'], 'Manufacturing equipment in the Xinpu Drying production base'))
         for n, i in enumerate(HOME_EQUIPMENT))
-    about_dots = ''.join(
-        '<button type="button" class="about-dot%s" data-goto="%d" aria-label="Show manufacturing image %d of %d"%s></button>'
-        % (' is-active' if n == 0 else '', n, n + 1, len(HOME_EQUIPMENT),
-           ' aria-current="true"' if n == 0 else '')
-        for n in range(len(HOME_EQUIPMENT)))
-    about_media = '''<div class="about-carousel" data-carousel>
+    about_media = '''<div class="about-carousel" data-carousel aria-roledescription="carousel" aria-label="Manufacturing equipment at the Xinpu Drying production base">
       <div class="about-carousel-slides">%s</div>
-      <div class="about-carousel-dots">%s</div>
-    </div>''' % (about_slides, about_dots)
+      <button type="button" class="about-arrow about-arrow--prev" data-prev aria-label="Previous image">%s</button>
+      <button type="button" class="about-arrow about-arrow--next" data-next aria-label="Next image">%s</button>
+    </div>''' % (about_slides, icon('arrow', 'icon icon-sm flip'), icon('arrow', 'icon icon-sm'))
     about_section = '''<section class="section">
   <div class="container about-grid">
     <div class="about-text">
