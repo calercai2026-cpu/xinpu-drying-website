@@ -1,5 +1,6 @@
 /* Xinpu Drying - progressive enhancement
-   header state, mobile navigation, hero carousel, product gallery, inquiry form.
+   header state, mobile navigation, hero carousel, about media carousel, product
+   gallery, inquiry form.
    Every feature degrades gracefully: without JavaScript the navigation, hero and
    gallery still work through CSS, and the inquiry form falls back to a mailto link. */
 (function () {
@@ -104,6 +105,50 @@
     show(0);
     start();
   }
+
+  /* ---------- compact media carousel (home about section) ---------- */
+  Array.prototype.forEach.call(doc.querySelectorAll('[data-carousel]'), function (root) {
+    var slides = root.querySelectorAll('.about-slide');
+    var dots = root.querySelectorAll('.about-dot');
+    var total = slides.length;
+    if (total < 2) return;
+    var index = 0;
+    var timer = null;
+    var still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var show = function (next) {
+      index = (next + total) % total;
+      for (var i = 0; i < total; i++) {
+        slides[i].classList.toggle('is-active', i === index);
+        if (dots[i]) {
+          dots[i].classList.toggle('is-active', i === index);
+          dots[i].setAttribute('aria-current', i === index ? 'true' : 'false');
+        }
+      }
+    };
+    var stop = function () {
+      if (timer) { window.clearInterval(timer); timer = null; }
+    };
+    var start = function () {
+      stop();
+      if (still) return;
+      timer = window.setInterval(function () { show(index + 1); }, 5000);
+    };
+    Array.prototype.forEach.call(dots, function (dot) {
+      dot.addEventListener('click', function () {
+        show(parseInt(dot.getAttribute('data-goto'), 10) || 0);
+        start();
+      });
+    });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+    doc.addEventListener('visibilitychange', function () {
+      if (doc.hidden) { stop(); } else { start(); }
+    });
+    show(0);
+    start();
+  });
 
   /* ---------- product gallery ---------- */
   var gallery = doc.querySelector('[data-gallery]');
