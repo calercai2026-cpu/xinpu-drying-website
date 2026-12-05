@@ -75,14 +75,22 @@ def asset(root, path):
 def img_url(original, variant='main'):
     entry = media.get(original)
     if not entry:
+        if original.startswith('assets/'):
+            return original  # local upload, not listed in media.json
         raise KeyError('no media entry for %s' % original)
     return entry.get(variant) or entry['main']
 
 
 def img_tag(root, original, alt, variant='main', cls='', lazy=True, sizes=None, priority=False):
-    entry = media[original]
-    src = asset(root, entry.get(variant) or entry['main'])
-    w, h = entry.get('w', 0), entry.get('h', 0)
+    entry = media.get(original)
+    if entry:
+        src = asset(root, entry.get(variant) or entry['main'])
+        w, h = entry.get('w', 0), entry.get('h', 0)
+    elif original.startswith('assets/'):
+        src = asset(root, original)  # local upload, not listed in media.json
+        w, h = 0, 0
+    else:
+        raise KeyError('no media entry for %s' % original)
     attrs = ['src="%s"' % esc(src), 'alt="%s"' % esc(alt)]
     if w and h and variant == 'main':
         attrs.append('width="%d" height="%d"' % (w, h))
@@ -100,6 +108,10 @@ def localize(root, body_html):
     """Rewrite remote image sources in rich text to the local optimised files."""
     def repl(match):
         original = html.unescape(match.group(1))
+        if not original.startswith(('http://', 'https://')):
+            if original.startswith('assets/'):
+                return 'src="%s"' % esc(asset(root, original))
+            return match.group(0)
         entry = media.get(original)
         if not entry:
             raise KeyError('no media entry for %s' % original)

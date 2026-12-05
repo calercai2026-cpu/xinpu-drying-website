@@ -1,9 +1,10 @@
-name: Deploy site to GitHub Pages
+name: Build and deploy the site
 
-# Images and fonts are stored base64-encoded under assets-src/ because the
+# The images and fonts are stored base64-encoded under assets-src/ because the
 # GitHub connector that publishes this repository can only write text files.
-# This workflow decodes them into docs/ and publishes the site. When GitHub
-# Actions is allowed to write, the decoded files are also committed to docs/.
+# Every push to main decodes the assets, rebuilds the site from src/content
+# and publishes docs/ to GitHub Pages. Adding content is therefore just a
+# commit: edit src/content/*.json (or run tools/add_content.py) and push.
 
 on:
   push:
@@ -11,7 +12,7 @@ on:
   workflow_dispatch:
 
 permissions:
-  contents: write
+  contents: read
   pages: write
   id-token: write
 
@@ -25,11 +26,10 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: Decode base64 assets into docs/
+      - name: Decode the encoded assets into docs/
         if: hashFiles('assets-src/MANIFEST.txt') != ''
         run: |
           set -euo pipefail
-          expected=$(wc -l < assets-src/MANIFEST.txt)
           count=0
           while IFS= read -r -d '' src; do
             out="docs/${src#assets-src/}"
@@ -38,28 +38,19 @@ jobs:
             base64 -d "$src" > "$out"
             count=$((count + 1))
           done < <(find assets-src -type f -name '*.b64' -print0)
-          echo "decoded $count of $expected files"
-          test "$count" -eq "$expected"
+          echo "decoded $count assets"
+          while IFS= read -r out; do
+            if [ ! -s "$out" ]; then
+              echo "missing or empty asset: $out"
+              exit 1
+            fi
+          done < assets-src/MANIFEST.txt
+
+      - name: Build the site
+        run: python3 src/build.py
 
       - name: Validate the site
         run: python3 tools/check_site.py
-
-      - name: Commit decoded assets
-        id: commit
-        if: hashFiles('assets-src/MANIFEST.txt') != ''
-        continue-on-error: true
-        run: |
-          set -euo pipefail
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A docs
-          git rm -r -q assets-src
-          git commit -m "Add optimised images and self-hosted fonts"
-          git push origin HEAD:main
-
-      - name: Explain a skipped commit
-        if: steps.commit.outcome == 'failure'
-        run: echo "::notice::GitHub Actions is not allowed to write to this repository. The encoded sources stay in assets-src/ and the decoded images are published with the Pages artifact."
 
       - uses: actions/upload-pages-artifact@v3
         with:
@@ -69,6 +60,7 @@ jobs:
     needs: build
     runs-on: ubuntu-latest
     permissions:
+      contents: read
       pages: write
       id-token: write
     environment:
