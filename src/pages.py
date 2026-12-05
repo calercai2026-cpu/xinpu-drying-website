@@ -347,7 +347,7 @@ def products_index():
     root = root_for(1)
     cards = []
     for c in products['categories']:
-        image = c['image'] if c['products'] else PRODUCT_BY_SLUG['reciprocating-grate']['gallery'][0]
+        image = c['image'] if c.get('image') else PRODUCT_BY_SLUG['reciprocating-grate']['gallery'][0]
         cards.append('''<article class="card category-card">
   <a class="card-media" href="%s" tabindex="-1" aria-hidden="true">%s</a>
   <div class="card-body">
