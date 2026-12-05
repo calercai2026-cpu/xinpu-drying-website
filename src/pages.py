@@ -6,7 +6,7 @@ from lib import (ARTICLE_BY_SLUG, BASE, BUILD_DATE, CATEGORY_BY_SLUG, FEATURED_P
                  img_abs, layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
                  projects_by_industry, root_for, section_head, site, solutions, stats_grid, strip_tags, url, write)
 
-HOME_EQUIPMENT = [0, 5]
+HOME_EQUIPMENT = [0, 1, 2, 3, 4, 5]
 INDUSTRIES_SERVED = 'Lithium battery materials, catalyst, fluorochemical, environmental protection, chemical, pharmaceutical, food'
 
 
@@ -62,9 +62,20 @@ def home():
                  stats_grid(site['stats'], 'stats stats--intro'))
 
     about = pages['about']
-    about_media = ''.join(
-        '<figure class="about-figure">%s</figure>' % img_tag(root, equipment[i]['image'], 'Manufacturing equipment in the Xinpu Drying production base')
-        for i in HOME_EQUIPMENT)
+    about_slides = ''.join(
+        '<figure class="about-slide%s">%s</figure>'
+        % (' is-active' if n == 0 else '',
+           img_tag(root, equipment[i]['image'], 'Manufacturing equipment in the Xinpu Drying production base'))
+        for n, i in enumerate(HOME_EQUIPMENT))
+    about_dots = ''.join(
+        '<button type="button" class="about-dot%s" data-goto="%d" aria-label="Show manufacturing image %d of %d"%s></button>'
+        % (' is-active' if n == 0 else '', n, n + 1, len(HOME_EQUIPMENT),
+           ' aria-current="true"' if n == 0 else '')
+        for n in range(len(HOME_EQUIPMENT)))
+    about_media = '''<div class="about-carousel" data-carousel>
+      <div class="about-carousel-slides">%s</div>
+      <div class="about-carousel-dots">%s</div>
+    </div>''' % (about_slides, about_dots)
     about_section = '''<section class="section">
   <div class="container about-grid">
     <div class="about-text">
