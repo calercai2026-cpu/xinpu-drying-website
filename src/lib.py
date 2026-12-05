@@ -179,6 +179,7 @@ ICONS = {
     'check': '<path d="m5 12.5 4.5 4.5L19 7.5"/>',
     'arrow': '<path d="M5 12h14"/><path d="m13 6 6 6-6 6"/>',
     'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+    'external': '<path d="M14 4h6v6"/><path d="M20 4 10 14"/><path d="M19 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1h5"/>',
 }
 
 
@@ -266,6 +267,10 @@ def footer(root):
             ('Honors & Qualifications', 'about/honors/'), ('Development History', 'about/history/'),
             ('News', 'news/'), ('Service Support', 'service/'), ('Contact us', 'contact/')])
     emails = ''.join('<li><a href="mailto:%s">%s</a></li>' % (esc(e), esc(e)) for e in contact['emails'])
+    social_links = ''.join(
+        '<li><a class="social-link" href="%s" target="_blank" rel="noopener noreferrer">%s%s</a></li>'
+        % (esc(s['url']), esc(s['name']), icon('external', 'icon social-icon'))
+        for s in site.get('social', []))
     year = BUILD_DATE[:4]
     return '''<footer class="site-footer">
   <div class="container footer-grid">
@@ -294,10 +299,9 @@ def footer(root):
         <li><span class="contact-label">Production base</span><span>%s</span></li>
       </ul>
     </div>
-    <div class="footer-col footer-qr">
+    <div class="footer-col footer-social">
       <h2>Follow us</h2>
-      <img src="%s" width="400" height="400" alt="Xinpu Drying WeChat official account QR code" loading="lazy" decoding="async">
-      <p>WeChat official account</p>
+      <ul class="social-list">%s</ul>
     </div>
   </div>
   <div class="container footer-bottom">
@@ -317,7 +321,7 @@ def footer(root):
         product_links, company_links,
         esc(contact['phone_href']), esc(contact['phone_display']), esc(contact['person']), emails,
         esc(contact['office']), esc(contact['factory']),
-        esc(asset(root, 'assets/img/wechat-qr.png')),
+        social_links,
         year, esc(site['name']),
         esc(site['cn_site']), esc(url(root, 'sitemap.xml')), esc(url(root, 'llms.txt')), esc(url(root, 'llms-full.txt')),
     )
