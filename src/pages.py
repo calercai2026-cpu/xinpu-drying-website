@@ -3,7 +3,7 @@
 from lib import (ARTICLE_BY_SLUG, BASE, BUILD_DATE, CATEGORY_BY_SLUG, FEATURED_PRODUCTS, INDUSTRY_BY_SLUG,
                  NEWS_CAT_BY_SLUG, PRODUCT_BY_SLUG, PROJECT_BY_SLUG, abs_url, asset, breadcrumb_jsonld, clip,
                  cta_band, equipment, esc, footer, honors, html_to_text, icon, img_tag, img_url, jsonld_block,
-                 layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
+                 img_abs, layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
                  projects_by_industry, root_for, section_head, site, solutions, stats_grid, strip_tags, url, write)
 
 HOME_EQUIPMENT = [0, 5]
@@ -500,14 +500,14 @@ def product_detail(p):
         '@type': 'Product',
         'name': p['title'],
         'description': p['summary'],
-        'image': [abs_url(img_url(g)) for g in p['gallery']],
+        'image': [img_abs(img_url(g)) for g in p['gallery']],
         'category': c['name'],
         'brand': {'@type': 'Brand', 'name': site['short_name']},
         'manufacturer': {'@id': BASE + '/#organization'},
         'url': abs_url(path),
     }
     return layout(title=p['meta_title'], description=p['meta_description'], path=path, depth=3, body=body,
-                  active='products', og_image=abs_url(img_url(p['gallery'][0])),
+                  active='products', og_image=img_abs(img_url(p['gallery'][0])),
                   jsonld=[org_jsonld(), breadcrumb_jsonld(crumbs), product_ld])
 
 

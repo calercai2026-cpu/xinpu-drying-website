@@ -1,5 +1,6 @@
 {
   "base_url": "https://calercai2026-cpu.github.io/xinpu-drying-website",
+  "image_base": "",
   "name": "Jiangsu Xinpu Drying Engineering Technology Co., Ltd.",
   "short_name": "Xinpu Drying",
   "cn_name": "江苏鑫普干燥工程科技有限公司",
@@ -11,7 +12,11 @@
     "phone_display": "+86 133 3788 6008",
     "phone_href": "+8613337886008",
     "person": "Manager Wang",
-    "emails": ["info@jsxpdrying.com", "xpdrying@163.com", "caler.cai@jsxpdrying.com"],
+    "emails": [
+      "info@jsxpdrying.com",
+      "xpdrying@163.com",
+      "caler.cai@jsxpdrying.com"
+    ],
     "sales_email": "caler.cai@jsxpdrying.com",
     "office": "20th Floor, Building 2, Bubugao Plaza, Wujin District, Changzhou City, Jiangsu, China",
     "factory": "Langxi Industrial Park, Jiangsu-Anhui Economic Cooperation Zone, Anhui, China",
@@ -41,20 +46,68 @@
     ]
   },
   "stats": [
-    {"value": "20+", "unit": "years", "label": "Industry experience"},
-    {"value": "268", "unit": "mu", "label": "Production base (17.9 ha)"},
-    {"value": "85,000", "unit": "m²", "label": "Workshop area"},
-    {"value": "200+", "unit": "sets", "label": "Manufacturing & testing equipment"}
+    {
+      "value": "20+",
+      "unit": "years",
+      "label": "Industry experience"
+    },
+    {
+      "value": "268",
+      "unit": "mu",
+      "label": "Production base (17.9 ha)"
+    },
+    {
+      "value": "85,000",
+      "unit": "m²",
+      "label": "Workshop area"
+    },
+    {
+      "value": "200+",
+      "unit": "sets",
+      "label": "Manufacturing & testing equipment"
+    }
   ],
   "about_stats": [
-    {"value": "25.8", "unit": "M RMB", "label": "Registered capital"},
-    {"value": "200+", "unit": "", "label": "Employees"},
-    {"value": "32", "unit": "", "label": "Technical R&D personnel"},
-    {"value": "8", "unit": "", "label": "Senior engineers"},
-    {"value": "85,000+", "unit": "m²", "label": "Workshop area"},
-    {"value": "45,000+", "unit": "m²", "label": "Heavy-duty workshop"},
-    {"value": "20+", "unit": "", "label": "Overhead cranes (100 t / 50 t)"},
-    {"value": "200+", "unit": "sets", "label": "Precision manufacturing & monitoring equipment"}
+    {
+      "value": "25.8",
+      "unit": "M RMB",
+      "label": "Registered capital"
+    },
+    {
+      "value": "200+",
+      "unit": "",
+      "label": "Employees"
+    },
+    {
+      "value": "32",
+      "unit": "",
+      "label": "Technical R&D personnel"
+    },
+    {
+      "value": "8",
+      "unit": "",
+      "label": "Senior engineers"
+    },
+    {
+      "value": "85,000+",
+      "unit": "m²",
+      "label": "Workshop area"
+    },
+    {
+      "value": "45,000+",
+      "unit": "m²",
+      "label": "Heavy-duty workshop"
+    },
+    {
+      "value": "20+",
+      "unit": "",
+      "label": "Overhead cranes (100 t / 50 t)"
+    },
+    {
+      "value": "200+",
+      "unit": "sets",
+      "label": "Precision manufacturing & monitoring equipment"
+    }
   ],
   "advantages": [
     {
@@ -79,12 +132,36 @@
     }
   ],
   "process": [
-    {"step": "01", "title": "Customer requirements", "text": "Share your material, capacity, moisture and temperature targets."},
-    {"step": "02", "title": "Site assessment", "text": "Our engineers review your site, utilities and layout constraints."},
-    {"step": "03", "title": "Engineering design", "text": "Process flow, equipment sizing and 3D layout are prepared for your approval."},
-    {"step": "04", "title": "Project execution", "text": "Fabrication is scheduled in our 85,000 m² workshops with in-house heavy lifting."},
-    {"step": "05", "title": "Manufacturing & installation", "text": "Equipment is delivered, installed and commissioned on site."},
-    {"step": "06", "title": "After-sales support", "text": "Operator training, spare parts and long-term technical service."}
+    {
+      "step": "01",
+      "title": "Customer requirements",
+      "text": "Share your material, capacity, moisture and temperature targets."
+    },
+    {
+      "step": "02",
+      "title": "Site assessment",
+      "text": "Our engineers review your site, utilities and layout constraints."
+    },
+    {
+      "step": "03",
+      "title": "Engineering design",
+      "text": "Process flow, equipment sizing and 3D layout are prepared for your approval."
+    },
+    {
+      "step": "04",
+      "title": "Project execution",
+      "text": "Fabrication is scheduled in our 85,000 m² workshops with in-house heavy lifting."
+    },
+    {
+      "step": "05",
+      "title": "Manufacturing & installation",
+      "text": "Equipment is delivered, installed and commissioned on site."
+    },
+    {
+      "step": "06",
+      "title": "After-sales support",
+      "text": "Operator training, spare parts and long-term technical service."
+    }
   ],
   "faq": [
     {

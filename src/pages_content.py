@@ -4,7 +4,7 @@ import json
 
 from lib import (ARTICLE_BY_SLUG, BASE, BUILD_DATE, INDUSTRY_BY_SLUG, NEWS_CAT_BY_SLUG, PROJECT_BY_SLUG,
                  abs_url, asset, breadcrumb_jsonld, clip, cta_band, esc, honors, html_to_text, icon, img_tag, img_url,
-                 layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
+                 img_abs, layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
                  project_card, redirects, root_for, section_head, site, solutions, strip_tags, url, write)
 
 
@@ -135,12 +135,12 @@ def project_detail(p):
         related_html, cta_band(root))
     article_ld = {
         '@type': 'Article', 'headline': p['title'], 'description': p['summary'],
-        'image': [abs_url(img_url(p['thumb']))] if p.get('thumb') else [],
+        'image': [img_abs(img_url(p['thumb']))] if p.get('thumb') else [],
         'author': {'@id': BASE + '/#organization'}, 'publisher': {'@id': BASE + '/#organization'},
         'mainEntityOfPage': abs_url(path), 'inLanguage': 'en',
     }
     return layout(title=p['meta_title'], description=p['meta_description'], path=path, depth=3, body=body,
-                  active='solutions', og_image=abs_url(img_url(p['thumb'])) if p.get('thumb') else None,
+                  active='solutions', og_image=img_abs(img_url(p['thumb'])) if p.get('thumb') else None,
                   jsonld=[org_jsonld(), breadcrumb_jsonld(crumbs), article_ld])
 
 
@@ -232,12 +232,12 @@ def article_detail(a):
     article_ld = {
         '@type': 'NewsArticle', 'headline': a['title'], 'description': a['summary'],
         'datePublished': a['date'], 'dateModified': a['date'],
-        'image': [abs_url(img_url(a['thumb']))] if a.get('thumb') else [],
+        'image': [img_abs(img_url(a['thumb']))] if a.get('thumb') else [],
         'author': {'@id': BASE + '/#organization'}, 'publisher': {'@id': BASE + '/#organization'},
         'articleSection': cat['name'], 'mainEntityOfPage': abs_url(path), 'inLanguage': 'en',
     }
     return layout(title=a['meta_title'], description=a['meta_description'], path=path, depth=2, body=body,
-                  active='news', og_type='article', og_image=abs_url(img_url(a['thumb'])) if a.get('thumb') else None,
+                  active='news', og_type='article', og_image=img_abs(img_url(a['thumb'])) if a.get('thumb') else None,
                   jsonld=[org_jsonld(), breadcrumb_jsonld(crumbs), article_ld])
 
 

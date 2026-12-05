@@ -3,6 +3,8 @@
 
 Usage:  python3 src/build.py
 """
+import hashlib
+import json
 import os
 import sys
 
@@ -10,7 +12,41 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import pages  # noqa: E402
 import pages_content  # noqa: E402
-from lib import BUILD_DATE, DOCS, news, products, redirects, solutions, write  # noqa: E402
+from lib import BASE, BUILD_DATE, DOCS, news, products, redirects, solutions, write  # noqa: E402
+
+ASSET_EXT = ('.webp', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.ico', '.woff2', '.woff', '.ttf')
+
+
+def write_manifest():
+    """Write docs/assets-manifest.json: the exact list of files a server has to host."""
+    files = []
+    for folder in ('assets/img', 'assets/fonts'):
+        base = os.path.join(DOCS, folder)
+        for dirpath, _dirs, names in os.walk(base):
+            for name in sorted(names):
+                if not name.lower().endswith(ASSET_EXT):
+                    continue
+                full = os.path.join(dirpath, name)
+                rel = os.path.relpath(full, DOCS).replace(os.sep, '/')
+                data = open(full, 'rb').read()
+                item = {'path': rel, 'bytes': len(data), 'sha256': hashlib.sha256(data).hexdigest()}
+                try:
+                    from PIL import Image
+                    with Image.open(full) as im:
+                        item['width'], item['height'] = im.size
+                except Exception:
+                    pass
+                files.append(item)
+    files.sort(key=lambda item: item['path'])
+    manifest = {
+        'generated': BUILD_DATE,
+        'site': BASE,
+        'count': len(files),
+        'total_bytes': sum(item['bytes'] for item in files),
+        'files': files,
+    }
+    write('assets-manifest.json', json.dumps(manifest, ensure_ascii=False, indent=1) + '\n')
+    return manifest
 
 
 def clean():
@@ -73,6 +109,8 @@ def main():
     pages_content.llms_full_txt()
     pages_content.redirect_pages()
     write('.nojekyll', '')
+    manifest = write_manifest()
+    print('asset manifest: %d files, %.1f MB' % (manifest['count'], manifest['total_bytes'] / 1048576))
     print('cleaned %d stale files' % removed)
     print('pages: %d (+ 404.html, %d redirects, robots.txt, sitemap.xml, llms.txt, llms-full.txt)'
           % (len(entries), len(redirects)))

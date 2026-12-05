@@ -28,6 +28,8 @@ equipment = load('equipment.json')
 redirects = load('redirects.json')
 
 BASE = site['base_url'].rstrip('/')
+# Optional absolute base for images (overseas server or CDN). Empty = keep the images next to the site.
+IMAGE_BASE = (site.get('image_base') or '').rstrip('/')
 PRODUCT_BY_SLUG = {p['slug']: p for p in products['items']}
 CATEGORY_BY_SLUG = {c['slug']: c for c in products['categories']}
 PROJECT_BY_SLUG = {p['slug']: p for p in solutions['items']}
@@ -68,6 +70,13 @@ def abs_url(path):
     return BASE + '/' + path.lstrip('/')
 
 
+def img_abs(path):
+    """Absolute URL of an image path, honouring image_base."""
+    if IMAGE_BASE:
+        return IMAGE_BASE + '/' + path.lstrip('/')
+    return abs_url(path)
+
+
 def asset(root, path):
     return root + path.lstrip('/')
 
@@ -84,13 +93,14 @@ def img_url(original, variant='main'):
 def img_tag(root, original, alt, variant='main', cls='', lazy=True, sizes=None, priority=False):
     entry = media.get(original)
     if entry:
-        src = asset(root, entry.get(variant) or entry['main'])
+        path = entry.get(variant) or entry['main']
         w, h = entry.get('w', 0), entry.get('h', 0)
     elif original.startswith('assets/'):
-        src = asset(root, original)  # local upload, not listed in media.json
+        path = original  # local upload, not listed in media.json
         w, h = 0, 0
     else:
         raise KeyError('no media entry for %s' % original)
+    src = (IMAGE_BASE + '/' + path) if IMAGE_BASE else asset(root, path)
     attrs = ['src="%s"' % esc(src), 'alt="%s"' % esc(alt)]
     if w and h and variant == 'main':
         attrs.append('width="%d" height="%d"' % (w, h))
@@ -110,12 +120,14 @@ def localize(root, body_html):
         original = html.unescape(match.group(1))
         if not original.startswith(('http://', 'https://')):
             if original.startswith('assets/'):
-                return 'src="%s"' % esc(asset(root, original))
+                src = (IMAGE_BASE + '/' + original) if IMAGE_BASE else asset(root, original)
+                return 'src="%s"' % esc(src)
             return match.group(0)
         entry = media.get(original)
         if not entry:
             raise KeyError('no media entry for %s' % original)
-        return 'src="%s"' % esc(asset(root, entry['main']))
+        src = (IMAGE_BASE + '/' + entry['main']) if IMAGE_BASE else asset(root, entry['main'])
+        return 'src="%s"' % esc(src)
     return re.sub(r'src="([^"]+)"', repl, body_html)
 
 

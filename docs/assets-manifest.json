@@ -1,0 +1,1877 @@
+{
+ "generated": "2026-12-05",
+ "site": "https://calercai2026-cpu.github.io/xinpu-drying-website",
+ "count": 269,
+ "total_bytes": 16804909,
+ "files": [
+  {
+   "path": "assets/fonts/ibm-plex-mono-latin-400-normal.woff2",
+   "bytes": 14708,
+   "sha256": "08949f728dc52d528e69b1667d15c89a5686a4ee9a296ff90983985f99c380f7"
+  },
+  {
+   "path": "assets/fonts/ibm-plex-mono-latin-500-normal.woff2",
+   "bytes": 14888,
+   "sha256": "01d285447409c8a588692162439a038b8cbd7871309ee20267b0d2d91c6e8e22"
+  },
+  {
+   "path": "assets/fonts/ibm-plex-sans-latin-400-normal.woff2",
+   "bytes": 22588,
+   "sha256": "3b646991d30055a93a4ecc499713d4347953a74a947ecab435ab72070cbdab0e"
+  },
+  {
+   "path": "assets/fonts/ibm-plex-sans-latin-500-normal.woff2",
+   "bytes": 24184,
+   "sha256": "0717336fb31fcdcde4b8deb3675bb4a0f7f6d484864afcd6751ac29975962203"
+  },
+  {
+   "path": "assets/fonts/ibm-plex-sans-latin-600-normal.woff2",
+   "bytes": 24252,
+   "sha256": "8960851d691c054ed38e259bdcf1a6190d157b4203ed5bb32c632a863fb8ec2f"
+  },
+  {
+   "path": "assets/fonts/spectral-latin-500-normal.woff2",
+   "bytes": 22836,
+   "sha256": "2b70215ed40f2c73bbc7bb53cff9c8975a244c8462569e60989c77b8c5a87a00"
+  },
+  {
+   "path": "assets/fonts/spectral-latin-600-normal.woff2",
+   "bytes": 22936,
+   "sha256": "33faca8b5795a0de1af77cbc43a050a3655c4b1e03e04847fdef4d19d2e361d2"
+  },
+  {
+   "path": "assets/img/a-phi-18m-spray-drying-tower-for-lithium-battery-materials-capable-card.webp",
+   "bytes": 51922,
+   "sha256": "88064d797f9add2b6c2fc281bdf9409d2b2637de7e2a908533d8666bacd1fad9",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/a-phi-18m-spray-drying-tower-for-lithium-battery-materials-capable-fig-1.webp",
+   "bytes": 14022,
+   "sha256": "3315d130a7ee40347b621a8c4f188f49c7ac984a472e42cfc4f0b3c8c3547f04",
+   "width": 512,
+   "height": 384
+  },
+  {
+   "path": "assets/img/a-phi-18m-spray-drying-tower-for-lithium-battery-materials-capable.webp",
+   "bytes": 83452,
+   "sha256": "96e20c644fa6d5dee4b20391d8e5422cd2ca3ae1538ab761a5d81e8a8344d611",
+   "width": 776,
+   "height": 582
+  },
+  {
+   "path": "assets/img/airflow-dryer-1-card.webp",
+   "bytes": 36130,
+   "sha256": "aac6a1c3202cc7a45dea222e3a57704d3c4c4a3fc69093025e3c13d02b81734f",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/airflow-dryer-1.webp",
+   "bytes": 54002,
+   "sha256": "ac5a613693a416748b86de8f6438c57252b09a203c89e395ef2ee7a1cf96ad9a",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "path": "assets/img/airflow-dryer-2.webp",
+   "bytes": 37668,
+   "sha256": "e2e4bfe263bbe983b6f9c3e5c5f4a9a79202086111cfca09062b69a2cda50a6e",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/airflow-dryer-fig-1.webp",
+   "bytes": 21640,
+   "sha256": "1aefe984c5d753739a9235bd321a08d5db0f0bdfadb8e9aedf197fbae138e52a",
+   "width": 759,
+   "height": 480
+  },
+  {
+   "path": "assets/img/application-of-drying-equipment-in-the-food-industry-card.webp",
+   "bytes": 53588,
+   "sha256": "20e4292dd03f692c8f74da278fd872b6cb81cfb7d3afb64ffff8d05ff287937c",
+   "width": 640,
+   "height": 429
+  },
+  {
+   "path": "assets/img/application-of-drying-equipment-in-the-food-industry.webp",
+   "bytes": 96320,
+   "sha256": "f4f3077aae64b0a304d2dd9826967126928d3358ad7a273a56fdffeb819e38cd",
+   "width": 822,
+   "height": 551
+  },
+  {
+   "path": "assets/img/baghouse-dust-collector-1-card.webp",
+   "bytes": 51994,
+   "sha256": "47494380c1006627c0f3a7f1e70a424daa5ad2acdbdee03319125b1cdc622e96",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/baghouse-dust-collector-1.webp",
+   "bytes": 82784,
+   "sha256": "b4625ec1aae3819578f4fd507ae1391e2102bbb9789fe47de06e61ca41067c83",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/box-type-calcination-oven-1-card.webp",
+   "bytes": 43320,
+   "sha256": "cab9da9aa6b1845906e442fe017e9a0402706818d24c61c99c1d3ead726d5e03",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/box-type-calcination-oven-1.webp",
+   "bytes": 73754,
+   "sha256": "ded8893f6eadb8b4475108037e6d7030ef4bc806e5d71b6f3fc9f758de5273fd",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "path": "assets/img/box-type-calcination-oven-2.webp",
+   "bytes": 38942,
+   "sha256": "7b766653caeb2b9168144fe8de767c85c3f5fdc231d267ee77a17c4b5ad18abd",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/box-type-calcination-oven-3.webp",
+   "bytes": 48448,
+   "sha256": "d5f4d96fcbb94390dec97368207310c4ae8ff1e4987252d81e608530d035d549",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/box-type-calcination-oven-4.webp",
+   "bytes": 49052,
+   "sha256": "99b35e559688ce2d35b9320f5adf5056409fb3d04bcf6395b75269ec8df9c0a9",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/category-auxiliary-equipment.webp",
+   "bytes": 228,
+   "sha256": "1b24dbcf0a096633dca584f5d205d75c3a4f3d4cd1357caae8742d3ff3b3dad0",
+   "width": 724,
+   "height": 114
+  },
+  {
+   "path": "assets/img/category-calcination-equipment.webp",
+   "bytes": 17440,
+   "sha256": "222833209a1e37014a3f721d965435acdd2344e1f5700cea36bcd6edf90bf4ea",
+   "width": 352,
+   "height": 263
+  },
+  {
+   "path": "assets/img/category-closed-loop-drying.webp",
+   "bytes": 21292,
+   "sha256": "cbe56ee07512c6ba6d37d5bb20adfe5f590c11e4d3a30ae57420e04071557bbe",
+   "width": 352,
+   "height": 264
+  },
+  {
+   "path": "assets/img/category-combustion-equipment.webp",
+   "bytes": 16836,
+   "sha256": "5fbf1668fb316713db07fb2c284f6049d2464c179ec1645a3cbbfb4ab01b81dc",
+   "width": 352,
+   "height": 264
+  },
+  {
+   "path": "assets/img/category-drying-equipment.webp",
+   "bytes": 29322,
+   "sha256": "9b38ef93e46f3d5560ae2ef8c273ff3f97ce9772f07702025b407ad3a73ed0c0",
+   "width": 352,
+   "height": 263
+  },
+  {
+   "path": "assets/img/centrifugal-spray-dryer-1-card.webp",
+   "bytes": 58924,
+   "sha256": "b8879abfb4482cfacb8b5f58a217deaaed34376ffc52b988dcd846d8f0b8ec12",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/centrifugal-spray-dryer-1.webp",
+   "bytes": 97722,
+   "sha256": "c278bca35628acdc55c2393f4b68ef3491accb9f73cf74f94b0af942e41cbdf2",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/centrifugal-spray-dryer-2.webp",
+   "bytes": 47684,
+   "sha256": "6abbbb55786e5503eb70ae697776f92d8d7b6fd3ebc9beacdf927e12d3c54611",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/centrifugal-spray-dryer-3.webp",
+   "bytes": 61718,
+   "sha256": "a22694b36b3a1c3cce121c3bcf0c3962fc3816d0c962c4f94e22b7c1e4910f2f",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/centrifugal-spray-dryer-4.webp",
+   "bytes": 55596,
+   "sha256": "ac61ce616436c78e2a009fe2cbfcfa6bd3503883b9cb0b6b041193f9cf27f1a3",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/centrifugal-spray-dryer-fig-1.webp",
+   "bytes": 46380,
+   "sha256": "4dfa552afc198fa5acd1886552bf698aa4f0b35cbb03c901ceb2bfd2bd81a7f5",
+   "width": 1200,
+   "height": 646
+  },
+  {
+   "path": "assets/img/closed-loop-flash-drying-system-1-card.webp",
+   "bytes": 32618,
+   "sha256": "78f4a422bdaf3d2a23bfb25858d79131ffaacc0ac764a8cab6bd36cd1fe03607",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/closed-loop-flash-drying-system-1.webp",
+   "bytes": 53182,
+   "sha256": "f7fee65a656465404537503e1024cdb491c33beb48f088c9a3bfa4289fccb025",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "path": "assets/img/closed-loop-flash-drying-system-2.webp",
+   "bytes": 62516,
+   "sha256": "670d97da9ba921cb35d5ec3c259abbc01e7b93a4eb4910d2536743385e8781cc",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/closed-loop-fluidized-bed-drying-system-1-card.webp",
+   "bytes": 33984,
+   "sha256": "3e8e6739affa21a11d17f9148c7b32fdbf1bd92e3c8a5e61bac303c48619b8c1",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/closed-loop-fluidized-bed-drying-system-1.webp",
+   "bytes": 52658,
+   "sha256": "3d61a37868a8d5ced19965d357fbd2d863256bf9dd61fcc5751b46728d1e3568",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "path": "assets/img/closed-loop-rotary-kiln-drying-system-2.webp",
+   "bytes": 93620,
+   "sha256": "1ab494835adce12f6643e178aeb76f3b6a026ba4eea35b2ebb5e07f85bccda3e",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/closed-loop-rotary-kiln-drying-system-3.webp",
+   "bytes": 71542,
+   "sha256": "012b4ad511f5ff7f48620d38c4f1bc5dbcc55c6f853ffe971cf69999e7b5589e",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/closed-loop-spray-drying-system-1-card.webp",
+   "bytes": 48224,
+   "sha256": "c5e2935c35c85921ae936cfd551ed12968abe8560933ccc67b0905c1128d42af",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/closed-loop-spray-drying-system-1.webp",
+   "bytes": 77828,
+   "sha256": "425d8949e7a7ce2a6aab66694bb28b10d5b665b9a0139c00ab5b5923c72f0408",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "path": "assets/img/closed-loop-spray-drying-system-2.webp",
+   "bytes": 61124,
+   "sha256": "965d3b9892390ef1a2d2273d6eb8f3494b5346f66fe81bb32ba74cddd9c440fa",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/closed-loop-spray-drying-system-3.webp",
+   "bytes": 67792,
+   "sha256": "7ad2f4e811b2fb4c168014fbe28a6e9913d29c9af312e69191d9617c77375a9f",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-atmosphere-furnace-1-card.webp",
+   "bytes": 41916,
+   "sha256": "200068c7c217f75858c56374b20e6ee8056519e53824259679f929d4a7920713",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/continuous-rotary-atmosphere-furnace-1.webp",
+   "bytes": 68906,
+   "sha256": "5b0d2f39f71a4bd5fbaceda1d65fb033db48cd4c77826802d86543d0af0fe8a2",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-atmosphere-furnace-2.webp",
+   "bytes": 77568,
+   "sha256": "31d418f2d5ab5dbcffba9dcfc3e1ea6fac010a1d68b46881f794bd57ed0a0e6b",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-1-card.webp",
+   "bytes": 31604,
+   "sha256": "24cca93413a799a167ad25cffaeee721f4c70e5d0adc633014a029e00318de79",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-1.webp",
+   "bytes": 53824,
+   "sha256": "95f4d9e94a4e5872db9decd0965bb9cbc86269e813d88b1f6cb9d1fd4e4311eb",
+   "width": 800,
+   "height": 533
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-2.webp",
+   "bytes": 100956,
+   "sha256": "0bbce04b0d8e3fdd5c76269fa111cdd1685571c02b3624e1934b179fceaff5ae",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-3.webp",
+   "bytes": 67900,
+   "sha256": "4cfe4bfcea099aaa841b82c37cd2fd303e8dd47f09e73f8589a27f5a1a354322",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-4.webp",
+   "bytes": 40310,
+   "sha256": "a88f81fb26a9a59baf2ec303efb84ee5639316b150be69c64d1c908e0503f7ee",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-5.webp",
+   "bytes": 24936,
+   "sha256": "13254c2bf09fb4e10ceba7b0f0582ba5eae1b1d9a3580bd98424174590d33689",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/continuous-rotary-kiln-6.webp",
+   "bytes": 78512,
+   "sha256": "3a61c603bcd9da383149ee35d5fcbcc24470ec5e7067acff52e39c183b4ce0e5",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/electrolyte-removal-rotary-drying-card.webp",
+   "bytes": 37310,
+   "sha256": "5f579f47e0ae59c6ef068e98852b6d26563ee13d2a5302fa87d1b688deedb3a2",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/electrolyte-removal-rotary-drying-fig-1.webp",
+   "bytes": 19136,
+   "sha256": "6e3577dc7b09376eaeb733f1e88af7f9bf0935b53f564481f9efe01bc375bbea",
+   "width": 1200,
+   "height": 451
+  },
+  {
+   "path": "assets/img/electrolyte-removal-rotary-drying.webp",
+   "bytes": 68336,
+   "sha256": "2056deb7c94c0a30c2f3466af38b015d7ba73ed28bbfca97ef4dc09e28955423",
+   "width": 866,
+   "height": 649
+  },
+  {
+   "path": "assets/img/equipment-01.webp",
+   "bytes": 107180,
+   "sha256": "f4928ed687bfc54debbfe20becf7110bea8d7036464e93579ae44275f5bd77ff",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-02.webp",
+   "bytes": 122858,
+   "sha256": "b5aa2d394cab173e399714485599aa0f5901efaa57d95371a473e71d072f4a89",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-03.webp",
+   "bytes": 106144,
+   "sha256": "fc5e20eab2a53dc608d48afd3fe764e7a3f30e54be3ba69edebd188a1bbcba00",
+   "width": 1200,
+   "height": 800
+  },
+  {
+   "path": "assets/img/equipment-04.webp",
+   "bytes": 151622,
+   "sha256": "abeb734288f17a63922d89ccfdb9c8f16d8e978b4bec5c97b6910b85c21611e1",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-05.webp",
+   "bytes": 110750,
+   "sha256": "4fc6390d4ab5c398841ae3490eb11c6f7aa6287223661e730c7fab1af13ae0b2",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-06.webp",
+   "bytes": 125818,
+   "sha256": "642c79d99e22b05865037b41938c72f8b0754208156862526ebdb59d0b5c751b",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-07.webp",
+   "bytes": 111676,
+   "sha256": "68c74308302626575dca82ac61430839b9677f66b037cd05b6eec32ab2700494",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-08.webp",
+   "bytes": 103622,
+   "sha256": "8010ef70f01176c0fc1c5b0755feefb7f5840339d085f5a7b2bf0eeeca23b6e7",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-09.webp",
+   "bytes": 130654,
+   "sha256": "4ad94829de51ae4e37c054f92974beebbb7216e40f71f7180672439f1c7a5275",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-10.webp",
+   "bytes": 157002,
+   "sha256": "b07b4129c177ac15c17a9cf7e7d2e7d2cddf990b518448f6f30aea69f6f676dc",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-11.webp",
+   "bytes": 64994,
+   "sha256": "d4469dbe3d2d48da07fd6c3e4255c3bf71490d2b6601f80fc8cf5d67781d9c45",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-12.webp",
+   "bytes": 77312,
+   "sha256": "dbb55bc28fa7e2743acaecfcdbec5ced90c4327b3d701aa6927f4cbdebf96bdb",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-13.webp",
+   "bytes": 26154,
+   "sha256": "bd8fb57bd9498798797dd0b81124f70224bf297027f1c0afec5c3a7af2964f52",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-14.webp",
+   "bytes": 73436,
+   "sha256": "40a14fe0d91df940b9846d2e75edd0d3347218f545b6a4689b28bdc3d30d9092",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-15.webp",
+   "bytes": 186538,
+   "sha256": "d531ebb56a2651a2c67089294940227a426649a5671c14026bd979689ebcf6a4",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-16.webp",
+   "bytes": 105524,
+   "sha256": "5d9d535624c127591dd0c3f97f582ac591817c666cc4bf2165eef086297b19e4",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-17.webp",
+   "bytes": 100546,
+   "sha256": "5b29012c9f1a4fb3d3d02fd418b462f19635e861ab11b071fb5c96c7acacacee",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-18.webp",
+   "bytes": 77800,
+   "sha256": "4812ad8867978c52e71f39fa93b179a550a15a87931ac366f36e1139827a7c00",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-19.webp",
+   "bytes": 100724,
+   "sha256": "bf0158757b3ac0d151370f92460b845d66b498956c50edf6dc0b2b9918b2a8d3",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-20.webp",
+   "bytes": 108158,
+   "sha256": "3ec82baed27836d55104c6066c457c3caba275cd039a789a27a4546e3d6680b3",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/equipment-21.webp",
+   "bytes": 94544,
+   "sha256": "548f3853936dae102723d1c6bc82fae796f4132c1389544f5a3d201728134863",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/favicon.png",
+   "bytes": 773,
+   "sha256": "ee85f1548eca5a09f6585ad13e5aa5848ee3d93f6f5c4d02434cc6c5c48c3a84",
+   "width": 32,
+   "height": 32
+  },
+  {
+   "path": "assets/img/ferric-phosphate-flash-drying-rotary-calcination-line-card.webp",
+   "bytes": 50362,
+   "sha256": "c9483b060651fdb3c70fe7c63943986284f9665dba2b61dee782bca3a5764a85",
+   "width": 640,
+   "height": 360
+  },
+  {
+   "path": "assets/img/ferric-phosphate-flash-drying-rotary-calcination-line-fig-1.webp",
+   "bytes": 43092,
+   "sha256": "22f750ec94e89f60ad58b0519a7651bc747ac3b922bb0a0521a7e6e85f0cc997",
+   "width": 1200,
+   "height": 674
+  },
+  {
+   "path": "assets/img/ferric-phosphate-flash-drying-rotary-calcination-line.webp",
+   "bytes": 105348,
+   "sha256": "6ef3b4c44b7b995d5c85e3289d56f965ec70ba45922f6a6347cc4df1e525c5b8",
+   "width": 896,
+   "height": 504
+  },
+  {
+   "path": "assets/img/finned-radiator-1-card.webp",
+   "bytes": 24834,
+   "sha256": "044ab9a8e62838ccab63be008112498016a86503eb76f41485181322c3ece9f1",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/finned-radiator-1.webp",
+   "bytes": 37692,
+   "sha256": "2be67485431ae164029c738402691ac8e801480d1838b5d0d7f24d1ead71e004",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/finned-radiator-fig-1.webp",
+   "bytes": 3644,
+   "sha256": "9912bf15bc3e400941f8245fa34cd787ffeaf55179ae32abe532aa14d8d2840b",
+   "width": 197,
+   "height": 164
+  },
+  {
+   "path": "assets/img/hero-1.webp",
+   "bytes": 101526,
+   "sha256": "4da67eb3baee358b3ad1fc90f66d78d4a9e978b6af7fb317599b84470890ed08",
+   "width": 1910,
+   "height": 955
+  },
+  {
+   "path": "assets/img/hero-2.webp",
+   "bytes": 175864,
+   "sha256": "09ee6aa27361e0ccf7afbe6369c678c1c0ad729195591cd1ecff5d9f060eb34d",
+   "width": 1910,
+   "height": 955
+  },
+  {
+   "path": "assets/img/hero-3.webp",
+   "bytes": 150842,
+   "sha256": "1a62c22fa15bb1e787cdfdc09c913e47ce7daaa8251f8bc12c65ce4d4ac058c6",
+   "width": 1910,
+   "height": 955
+  },
+  {
+   "path": "assets/img/high-compaction-density-lfp-spray-drying-technology-case-study-card.webp",
+   "bytes": 61008,
+   "sha256": "875c4992bfc6cf07d633ceaf527624960be3f3dbcc51b47ce808d35044a5e1fe",
+   "width": 640,
+   "height": 478
+  },
+  {
+   "path": "assets/img/high-compaction-density-lfp-spray-drying-technology-case-study.webp",
+   "bytes": 169896,
+   "sha256": "107ed18a26652f599e4b2ab1f09b2c88f39a3bd19aa61539aaa54f7b67471aab",
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-1-card.webp",
+   "bytes": 29398,
+   "sha256": "2bc365ae00530ce00563d10c28ab4b6ccbf350f7e0b4099e975f5b9a2c7ccc20",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-1.webp",
+   "bytes": 77800,
+   "sha256": "4812ad8867978c52e71f39fa93b179a550a15a87931ac366f36e1139827a7c00",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-2.webp",
+   "bytes": 47472,
+   "sha256": "2c7d33acf8ce106a0a83e36cffb3791f187d59f7dea73dce4a36e5b9db9839e9",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-3.webp",
+   "bytes": 56442,
+   "sha256": "29b2e33c891e6da417eade95c6ec4a934fd7818dc435267a3ee5b7ff108ce6b9",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-4.webp",
+   "bytes": 61438,
+   "sha256": "897f1fea1b3973e2449a112deb6bfffe979f5327c37a6945cbfd145f8efbdcc2",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-5.webp",
+   "bytes": 47988,
+   "sha256": "9fae4d17f36d80dbb1b26fc0f5897e06c98bae8de6d6e353d4fc356e3bdd0908",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-fig-1.webp",
+   "bytes": 16840,
+   "sha256": "5c9d846883c31f89f622e8f7e86adbed38bdf149cea2c122ca4a85e31fc1f304",
+   "width": 584,
+   "height": 208
+  },
+  {
+   "path": "assets/img/hollow-paddle-dryer-fig-2.webp",
+   "bytes": 79444,
+   "sha256": "e2731726bba2155593718a6685140b3f3ffe76d8077c3637717bae3f2fb6de34",
+   "width": 1200,
+   "height": 800
+  },
+  {
+   "path": "assets/img/honor-01.webp",
+   "bytes": 97650,
+   "sha256": "67ff7c51aac58effa1d8f6a8cb574b4e058a7a5a85cfa2d7bd9450589706199d",
+   "width": 900,
+   "height": 589
+  },
+  {
+   "path": "assets/img/honor-02.webp",
+   "bytes": 37676,
+   "sha256": "f153bd9c80c99b463c134ee6f766a6872096367f1c7a166adf1068338833f3b3",
+   "width": 900,
+   "height": 636
+  },
+  {
+   "path": "assets/img/honor-03.webp",
+   "bytes": 140896,
+   "sha256": "5f96e95fdb750f3dd4f7333c662477af1a4e0351b482583c565ed1cbd2e0414b",
+   "width": 800,
+   "height": 1136
+  },
+  {
+   "path": "assets/img/honor-04.webp",
+   "bytes": 127616,
+   "sha256": "9a01a3f1aba0a04a65a42ed80a89995835eeee7704e9ed16cd8faf53bb13ad23",
+   "width": 800,
+   "height": 1135
+  },
+  {
+   "path": "assets/img/honor-05.webp",
+   "bytes": 133718,
+   "sha256": "8538d6596aede00a098a8cfdf8cd8d5a7e3b689f8fe04da7bc22c7da6acb14ac",
+   "width": 800,
+   "height": 1132
+  },
+  {
+   "path": "assets/img/honor-06.webp",
+   "bytes": 147344,
+   "sha256": "16dc5b39d7e7c6cb8a9c0f8142f1ba84c4711d85c0f8a31ba60ddd93fa66edce",
+   "width": 800,
+   "height": 1132
+  },
+  {
+   "path": "assets/img/honor-07.webp",
+   "bytes": 135066,
+   "sha256": "07f5ce795540b5847f148c7a9502b344429d098646c1e48fea8521fb2b3a6126",
+   "width": 800,
+   "height": 1144
+  },
+  {
+   "path": "assets/img/honor-08.webp",
+   "bytes": 148030,
+   "sha256": "e118e0cd81c388f8a934a0a0c7bf0109c51cd6fd310b4452bcf006a7f463c7a8",
+   "width": 800,
+   "height": 1138
+  },
+  {
+   "path": "assets/img/honor-09.webp",
+   "bytes": 55174,
+   "sha256": "db6770934a9c1be21c834a58f8a2c7a51a37b4039bb9caf2f7aae7d165df0343",
+   "width": 893,
+   "height": 1184
+  },
+  {
+   "path": "assets/img/honor-10.webp",
+   "bytes": 58164,
+   "sha256": "53562dc2898ab0bb0505da5f2a608923f04622cc19c560536494e0a83997be2b",
+   "width": 900,
+   "height": 1168
+  },
+  {
+   "path": "assets/img/honor-11.webp",
+   "bytes": 55326,
+   "sha256": "459f5cd35a26ef68f635446735d3738800814d9f68f8c320d973310b64f3510d",
+   "width": 895,
+   "height": 1175
+  },
+  {
+   "path": "assets/img/honor-12.webp",
+   "bytes": 54930,
+   "sha256": "f100480ad45a06701b0b213908c584433a6e11e53b6833ab2db5a00654b45406",
+   "width": 879,
+   "height": 1175
+  },
+  {
+   "path": "assets/img/honor-13.webp",
+   "bytes": 54612,
+   "sha256": "7653ce061031a0038e1650cf30c521f94bf7d1f47fe9c0ff8fc7f6b6fd6e35d6",
+   "width": 876,
+   "height": 1175
+  },
+  {
+   "path": "assets/img/honor-14.webp",
+   "bytes": 62718,
+   "sha256": "a3e2c77362057f7cf37702dff4932b24b2010a42643113760d3fb634ae7c6911",
+   "width": 876,
+   "height": 1188
+  },
+  {
+   "path": "assets/img/honor-15.webp",
+   "bytes": 75652,
+   "sha256": "5721b21329c40d15e12cd4dc53aee984acb95dcd76b5edff6ed06b80538078fd",
+   "width": 741,
+   "height": 957
+  },
+  {
+   "path": "assets/img/honor-16.webp",
+   "bytes": 57160,
+   "sha256": "78653ad1967c082444029d96660111dec945b4eac7753d9417aa98c41e58def3",
+   "width": 775,
+   "height": 959
+  },
+  {
+   "path": "assets/img/honor-17.webp",
+   "bytes": 54764,
+   "sha256": "81e4293f38427ecdc70f1ae99c490d810bdf595ec9d6522812f61159ffb0e659",
+   "width": 723,
+   "height": 940
+  },
+  {
+   "path": "assets/img/honor-18.webp",
+   "bytes": 127324,
+   "sha256": "f3d1850fdf405c0eb7de730d1b3704d865329412730bd06b24d514c6a0f949ff",
+   "width": 900,
+   "height": 1266
+  },
+  {
+   "path": "assets/img/honor-19.webp",
+   "bytes": 123842,
+   "sha256": "308a1476a733644417a1ebb745de1f3cd25d7bde006af8041fe8d7d2e13d442a",
+   "width": 900,
+   "height": 1248
+  },
+  {
+   "path": "assets/img/honor-20.webp",
+   "bytes": 130982,
+   "sha256": "1be1a17ec7070c7a9bf04fe60da133597c21958e86311d6b64b8f0c4ac0024ab",
+   "width": 900,
+   "height": 1266
+  },
+  {
+   "path": "assets/img/honor-21.webp",
+   "bytes": 132382,
+   "sha256": "bc91ef7f0cc59e96704e5a967e23e3f90f705c92abdcfa0fd4dd52196fb0f335",
+   "width": 900,
+   "height": 1242
+  },
+  {
+   "path": "assets/img/honor-22.webp",
+   "bytes": 58058,
+   "sha256": "ad85c5c167dbe2b639b186508896464cc3f5b0109c53bbb60c072f04e6844003",
+   "width": 900,
+   "height": 1273
+  },
+  {
+   "path": "assets/img/honor-23.webp",
+   "bytes": 271010,
+   "sha256": "04ee8281c572a5253a1e57afa9b3e95bf50924c69959887eba621509258bb879",
+   "width": 900,
+   "height": 1273
+  },
+  {
+   "path": "assets/img/honor-24.webp",
+   "bytes": 83622,
+   "sha256": "00e1d340618be0d4eeb20e42f02057d5f6584ade04353d962ab310e7b16b8bbb",
+   "width": 900,
+   "height": 1273
+  },
+  {
+   "path": "assets/img/honor-25.webp",
+   "bytes": 56882,
+   "sha256": "79bfb845e13190efe1a7d08fd06cafbaf26012dcc0c171237a2c70243f844203",
+   "width": 900,
+   "height": 1273
+  },
+  {
+   "path": "assets/img/honor-26.webp",
+   "bytes": 55150,
+   "sha256": "a994ba512c0f92c75e4203ec90eaf869675363d4525cb7e1297049f8d4e2571b",
+   "width": 900,
+   "height": 1273
+  },
+  {
+   "path": "assets/img/horizontal-fluidized-bed-dryer-1-card.webp",
+   "bytes": 38296,
+   "sha256": "f662bbf8849a4d0348b42e03c52ebc11ff72fb7ab41ab59208b5068dc0c7850f",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/horizontal-fluidized-bed-dryer-1.webp",
+   "bytes": 59868,
+   "sha256": "d451b57256a37f6510c264fa28205e82c0abc53703fb150ddf8346a0d0584f19",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/horizontal-fluidized-bed-dryer-2.webp",
+   "bytes": 56650,
+   "sha256": "24a76772b1ea54c5a7c43de3be3b89520015e48cf4b6c99023a1d4ee778325b9",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/horizontal-fluidized-bed-dryer-fig-1.webp",
+   "bytes": 24570,
+   "sha256": "b1fe158fe76f6fd5840aa8a827c44bcf9d50ccd46a1f3be5cebc3d64719867f5",
+   "width": 563,
+   "height": 472
+  },
+  {
+   "path": "assets/img/hot-air-circulating-oven-1-card.webp",
+   "bytes": 15610,
+   "sha256": "6b20202deb6a88881ced6ee974529b91dcbe15d3e59d9aa03c31577dd47a2cbd",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/hot-air-circulating-oven-1.webp",
+   "bytes": 25594,
+   "sha256": "31311ea72bece31e9a970d8e460391811aecebee5eefcc013c7fafed16973862",
+   "width": 800,
+   "height": 600
+  },
+  {
+   "path": "assets/img/hot-air-furnace-1-card.webp",
+   "bytes": 16006,
+   "sha256": "14bce7149975322526d284b86a34b46b17564033bffdb6f3be5d770db7d73c5b",
+   "width": 640,
+   "height": 429
+  },
+  {
+   "path": "assets/img/hot-air-furnace-1.webp",
+   "bytes": 42126,
+   "sha256": "a23348a00b35714bcd20c7ecf8892b24096d93f6dfe619bf656a546fb9bc9cee",
+   "width": 1200,
+   "height": 805
+  },
+  {
+   "path": "assets/img/how-to-select-and-match-rotary-flash-dryers-rotary-roasting-kilns-card.webp",
+   "bytes": 29850,
+   "sha256": "9192f0de503a752d8fc153c0c08814e8f68322c9756ffcdd153bdbb42194047a",
+   "width": 640,
+   "height": 360
+  },
+  {
+   "path": "assets/img/how-to-select-and-match-rotary-flash-dryers-rotary-roasting-kilns-fig-1.webp",
+   "bytes": 140644,
+   "sha256": "e81d145c1b4d36321672093fdea2df9b8df7a06e34a453af2c8ab355bf2be905",
+   "width": 1200,
+   "height": 797
+  },
+  {
+   "path": "assets/img/how-to-select-and-match-rotary-flash-dryers-rotary-roasting-kilns-fig-2.webp",
+   "bytes": 169044,
+   "sha256": "d5aaf814adb81435373978d3bb78d280eb1fe3a2511796b546795084275a8e61",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/how-to-select-and-match-rotary-flash-dryers-rotary-roasting-kilns-fig-3.webp",
+   "bytes": 110422,
+   "sha256": "db9682aef184cc11f6d5a37bb9618983869e52372b7c7f249ab6450c3ed175fd",
+   "width": 1200,
+   "height": 797
+  },
+  {
+   "path": "assets/img/how-to-select-and-match-rotary-flash-dryers-rotary-roasting-kilns.webp",
+   "bytes": 60424,
+   "sha256": "a045bdf881bbe44fb9d574b80bb1a07364d3edc827fd78ff9bc4a961a2ce5d5e",
+   "width": 975,
+   "height": 548
+  },
+  {
+   "path": "assets/img/hydrogenation-catalyst-spray-drying-rotary-kiln-line-card.webp",
+   "bytes": 51372,
+   "sha256": "d01a96aeff700040bcd82fb8eb6a35d000dfd40c9d6e62860e9a54c27a5124dc",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/hydrogenation-catalyst-spray-drying-rotary-kiln-line-fig-1.webp",
+   "bytes": 47156,
+   "sha256": "a41f86317e62f05b531fe0fa604c7624fd4e3975c5a83bac65d5f9dfd508b4fa",
+   "width": 1200,
+   "height": 689
+  },
+  {
+   "path": "assets/img/hydrogenation-catalyst-spray-drying-rotary-kiln-line.webp",
+   "bytes": 85544,
+   "sha256": "67b5ac6a9bff987d9294e7ccb86d69b57e58ef1e7bc13c6c6b22d9147f1f380e",
+   "width": 796,
+   "height": 597
+  },
+  {
+   "path": "assets/img/industry-catalyst.webp",
+   "bytes": 70218,
+   "sha256": "77e72ec0a9fa200a6a1d1cd8b12263d792890ef7e7687ce778518d9b0b8fbedc",
+   "width": 720,
+   "height": 440
+  },
+  {
+   "path": "assets/img/industry-environmental-protection.webp",
+   "bytes": 49632,
+   "sha256": "552852976f96e5dab4795cfcf3c59cc4a2640ab53e0fec219c235e1fea8c079f",
+   "width": 720,
+   "height": 440
+  },
+  {
+   "path": "assets/img/industry-fluorochemical.webp",
+   "bytes": 35806,
+   "sha256": "2a52b222772232f1b5caf0feb08fadad880e562230c78d22e1f47cb436fd5540",
+   "width": 720,
+   "height": 440
+  },
+  {
+   "path": "assets/img/industry-lithium-battery-materials.webp",
+   "bytes": 41368,
+   "sha256": "c61379ebbb9f35f56a77172123618e9774f3ea3fe80a8cb397a1c1ea516c860b",
+   "width": 720,
+   "height": 440
+  },
+  {
+   "path": "assets/img/is-high-density-lithium-iron-phosphate-truly-the-next-golden-card.webp",
+   "bytes": 45640,
+   "sha256": "357d1186cca7881c134ba9e7db2e5b52a674f168272ba0db2200362aea85bd44",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/is-high-density-lithium-iron-phosphate-truly-the-next-golden.webp",
+   "bytes": 68302,
+   "sha256": "edc0062c4532a5b46d6ff1c785f5267a3b499682ba424db20a46f182e63c059f",
+   "width": 796,
+   "height": 597
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-lithium-iron-phosphate-spray-drying-tower-card.webp",
+   "bytes": 40682,
+   "sha256": "e0f3292ec7d9f30c127fda76f8f031c55772422b550c1802bf2a2a1ed2c44766",
+   "width": 640,
+   "height": 461
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-lithium-iron-phosphate-spray-drying-tower-fig-1.webp",
+   "bytes": 30342,
+   "sha256": "23254fe8b7fb7670b87189538720cbe136567e8edcd4f00bfdff90b2697469e7",
+   "width": 640,
+   "height": 360
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-lithium-iron-phosphate-spray-drying-tower-fig-2.webp",
+   "bytes": 29306,
+   "sha256": "2ab18227bf20fe3151b011f0c569cef2fe9bbd87e8da8c4d82a4d15d1b176b1b",
+   "width": 640,
+   "height": 360
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-lithium-iron-phosphate-spray-drying-tower-fig-3.webp",
+   "bytes": 96210,
+   "sha256": "1b37aff8e3c8d2ec3ffdc1ffe2c959310232a624e9519204e3a4e43180cd355b",
+   "width": 1200,
+   "height": 578
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-lithium-iron-phosphate-spray-drying-tower.webp",
+   "bytes": 94860,
+   "sha256": "8d2b352eead06cc58d93ef63a4087f222519cd0a174bf70b848db81c9bea6bcb",
+   "width": 996,
+   "height": 717
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-technology-shines-at-cibf-shenzhen-international-card.webp",
+   "bytes": 54440,
+   "sha256": "24c828d48b78b861f3ce2fe199b5df59e4ac9a19551f5f1f26a1895ccbaf5715",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "path": "assets/img/jiangsu-xinpu-drying-technology-shines-at-cibf-shenzhen-international.webp",
+   "bytes": 108328,
+   "sha256": "db244182fe8e472d73a514e9bd4131cddb77db78722f9c98eb2d8d1935904a18",
+   "width": 890,
+   "height": 592
+  },
+  {
+   "path": "assets/img/jiangsu-xinpus-18-meter-large-diameter-spray-tower-passes-material-card.webp",
+   "bytes": 68114,
+   "sha256": "3e28573ba503f8d092148ab4038d5d63b3fd9d430b89619c932adb805806752c",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/jiangsu-xinpus-18-meter-large-diameter-spray-tower-passes-material.webp",
+   "bytes": 107734,
+   "sha256": "4ad758b2bf088f2efd8788149489c4b85d64bd5cce676b72813b2bbd6b19c9a7",
+   "width": 781,
+   "height": 586
+  },
+  {
+   "path": "assets/img/lithium-carbonate-drying-rotary-kiln-card.webp",
+   "bytes": 29256,
+   "sha256": "bdbfbd1cee69af3200c7e055780376c8aaac0963f98de2f063d41b22e925391f",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/lithium-carbonate-drying-rotary-kiln-fig-1.webp",
+   "bytes": 32954,
+   "sha256": "da80289f97d97922657597da7e545f1200422f6383d126e7e286473c92a13707",
+   "width": 1200,
+   "height": 659
+  },
+  {
+   "path": "assets/img/lithium-carbonate-drying-rotary-kiln.webp",
+   "bytes": 60438,
+   "sha256": "947f3c52feb098514a97f6dfdee1f93ac14ed478d146b144e6dba493643ed217",
+   "width": 890,
+   "height": 667
+  },
+  {
+   "path": "assets/img/lithium-iron-phosphate-spray-dryer-unit-card.webp",
+   "bytes": 63562,
+   "sha256": "14bd9d27bb12cc4552137b9ba35ae4107e41c1ae57580b717fa3580a923d9169",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/lithium-iron-phosphate-spray-dryer-unit-fig-1.webp",
+   "bytes": 41806,
+   "sha256": "042305e664aaf91e041b63efbf4e1e6dd72d3dc5b576763246c9a746f1156fb1",
+   "width": 1200,
+   "height": 619
+  },
+  {
+   "path": "assets/img/lithium-iron-phosphate-spray-dryer-unit.webp",
+   "bytes": 106672,
+   "sha256": "1e3cd6cb8a263536cd9882278b62190e0890da6cbb301c7f4711d920a05e5184",
+   "width": 794,
+   "height": 596
+  },
+  {
+   "path": "assets/img/live-core-chain-grate-1-card.webp",
+   "bytes": 12604,
+   "sha256": "9849a5325641e31264beb891c8ec60db8d713f69405d1c412fad10d7d895cfa9",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/live-core-chain-grate-1.webp",
+   "bytes": 14648,
+   "sha256": "21c188552e4c9aabf87c136c452a7906479e43f03a58965943d33b45cc5b78c3",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/live-core-chain-grate-2.webp",
+   "bytes": 38938,
+   "sha256": "3b7653e6c09762f258a6c10134688dda815e2e2f4223d00e9131c89231a2a6ab",
+   "width": 1000,
+   "height": 666
+  },
+  {
+   "path": "assets/img/live-core-chain-grate-3.webp",
+   "bytes": 24378,
+   "sha256": "cc8e6bab629c6193518f7f4b90c154c08d3ded4f954a1b7a04629bca8811d602",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/logo-white.png",
+   "bytes": 30587,
+   "sha256": "228359a89a78d0fd5168fe3735ed25e7babb6a94881bab96cfc5ef3756c59ad2",
+   "width": 328,
+   "height": 114
+  },
+  {
+   "path": "assets/img/mesh-belt-calcination-oven-1-card.webp",
+   "bytes": 34894,
+   "sha256": "720ff275c4797c6722ebc908fd31af534cb02bca6735dd3e93bd3bc50ded6a86",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/mesh-belt-calcination-oven-1.webp",
+   "bytes": 55350,
+   "sha256": "d307081fff6d8ceb12b2259ab2bfb0e0ad18d1c415f1c2f91668476fa586785c",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/mesh-belt-calcination-oven-2.webp",
+   "bytes": 51904,
+   "sha256": "ec0040f234cadec0b91c47835f5ce22dd21ab682127cec318a3d6c47ca33e9d2",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/mesh-belt-calcination-oven-3.webp",
+   "bytes": 46986,
+   "sha256": "424a176d4080839e579c1cc984d99e160cb778d1a6a1e6a9a6a1a0c1bdc6ba5a",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/mesh-belt-calcination-oven-4.webp",
+   "bytes": 48260,
+   "sha256": "cdca51aee5bf1d5f8a7b66f2a3c95db3c840e5e4aaeb6b54af5711d4238d930c",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/molecular-sieve-catalyst-flash-drying-rotary-kiln-line-card.webp",
+   "bytes": 59310,
+   "sha256": "ea5d5285cc6151c00f4d48060526230448b3e5e5c56140b1aa55036593151f33",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/molecular-sieve-catalyst-flash-drying-rotary-kiln-line-fig-1.webp",
+   "bytes": 43092,
+   "sha256": "22f750ec94e89f60ad58b0519a7651bc747ac3b922bb0a0521a7e6e85f0cc997",
+   "width": 1200,
+   "height": 674
+  },
+  {
+   "path": "assets/img/molecular-sieve-catalyst-flash-drying-rotary-kiln-line.webp",
+   "bytes": 100790,
+   "sha256": "e108877e1848a529fa777ecd8c1bf5ab8411273d1438fd2d3ecae2230b985330",
+   "width": 810,
+   "height": 607
+  },
+  {
+   "path": "assets/img/multi-layer-belt-dryer-1-card.webp",
+   "bytes": 36892,
+   "sha256": "ffa8bf4628ed714a2f45ce67da95752d847e7f8c20ee15ca151ba536f39cd6d0",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/multi-layer-belt-dryer-1.webp",
+   "bytes": 100724,
+   "sha256": "bf0158757b3ac0d151370f92460b845d66b498956c50edf6dc0b2b9918b2a8d3",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/multi-layer-belt-dryer-2.webp",
+   "bytes": 32336,
+   "sha256": "032fbed07ce67cfa21529138db35cee582b376c664fc3484c78d842c21d1fd13",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/multi-layer-belt-dryer-3.webp",
+   "bytes": 32870,
+   "sha256": "bfd27875ebe8c7c629597ffb9fe8c66c7339b2d4d501d6a405dc7a276de5e41e",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/oily-sludge-hot-desorption-rotary-kiln-card.webp",
+   "bytes": 34124,
+   "sha256": "0122b24a5375c079f91532c779259d5990a47d4d9cc45fddb00a1f3e1771a2db",
+   "width": 640,
+   "height": 425
+  },
+  {
+   "path": "assets/img/oily-sludge-hot-desorption-rotary-kiln.webp",
+   "bytes": 81584,
+   "sha256": "02e8481929601c71f39a29295c8d35ec6aa27f11c0deb2f4473005b76734e796",
+   "width": 925,
+   "height": 614
+  },
+  {
+   "path": "assets/img/ordinary-chain-grate-1-card.webp",
+   "bytes": 25544,
+   "sha256": "5ac36e10f7b4e34af4ab806a997c2e2e07ddb7ec21fb2fb533d6d8614827eb19",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "path": "assets/img/ordinary-chain-grate-1.webp",
+   "bytes": 66262,
+   "sha256": "37d861e55913881a9537ceaddb43f1aae630650947a7e7ff118a8a142306f6d5",
+   "width": 1000,
+   "height": 666
+  },
+  {
+   "path": "assets/img/our-company-was-invited-to-participate-in-the-commissioning-ceremony-card.webp",
+   "bytes": 50668,
+   "sha256": "58a06a1cc554f1416754830a0df243b01071e4bce26e2046bc7efc4fe9572a63",
+   "width": 640,
+   "height": 426
+  },
+  {
+   "path": "assets/img/our-company-was-invited-to-participate-in-the-commissioning-ceremony.webp",
+   "bytes": 199634,
+   "sha256": "fc28e78f2ea2245824348efecbe436b2394f488af333a4228c576ffe78be84bf",
+   "width": 1200,
+   "height": 798
+  },
+  {
+   "path": "assets/img/pressure-spray-dryer-1-card.webp",
+   "bytes": 37342,
+   "sha256": "e3674a985c17fd81818a80552d5c09dc0eb344dfee3bdd65e7fe1a2d21189677",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/pressure-spray-dryer-1.webp",
+   "bytes": 63080,
+   "sha256": "66801a77e6c3203296f4ad0a91d5785818ada1915ce7e6921d09c1e40874f420",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/pressure-spray-dryer-2.webp",
+   "bytes": 49722,
+   "sha256": "82a43c1104c96f4918878d34a081fa030fd0aaf9a43e56fae5fa28ceb549fcff",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/pressure-spray-dryer-3.webp",
+   "bytes": 27598,
+   "sha256": "b749899240f0651cf991cf9cf6116eeb8c2caeffc9adeb65d0e4f300b13ccce7",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/pressure-spray-dryer-4.webp",
+   "bytes": 35092,
+   "sha256": "b8d5adb4cd6422a14d31751cd10b8dc7dea738e79c0c77eebc891c3ab4566ac6",
+   "width": 676,
+   "height": 508
+  },
+  {
+   "path": "assets/img/pressure-spray-dryer-fig-1.webp",
+   "bytes": 64310,
+   "sha256": "e861bb967a05580e54a1531b0135a119a7fb69c5d410c20f60295753b4700c0b",
+   "width": 1200,
+   "height": 762
+  },
+  {
+   "path": "assets/img/ptfe-oven-card.webp",
+   "bytes": 14798,
+   "sha256": "da9ad3fc86d483b64ef5e7efddbb901a3d864333c2286a4c4fc8a1fb9d87c46b",
+   "width": 640,
+   "height": 425
+  },
+  {
+   "path": "assets/img/ptfe-oven.webp",
+   "bytes": 32944,
+   "sha256": "47c52310e1c920012438c73df70f9f7103d352ab1520cee07edb483f56c12c78",
+   "width": 1011,
+   "height": 672
+  },
+  {
+   "path": "assets/img/reciprocating-grate-1-card.webp",
+   "bytes": 9324,
+   "sha256": "33799b49203bfe40345aaf0f361eaf50ae5049e7513f3c66afbc81c2ffcd3799",
+   "width": 640,
+   "height": 512
+  },
+  {
+   "path": "assets/img/reciprocating-grate-1.webp",
+   "bytes": 10952,
+   "sha256": "277a67c287fce856e1e7b5c38132f256c2cbc3dfa37c1e8af8310ada7ed74693",
+   "width": 657,
+   "height": 526
+  },
+  {
+   "path": "assets/img/reciprocating-grate-2.webp",
+   "bytes": 23200,
+   "sha256": "d68361ea87c227053c8a4e55fc4cb0b30896dba8797933d3020f949a0b7c1d93",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/reciprocating-grate-3.webp",
+   "bytes": 15672,
+   "sha256": "f57a0ee18a77838f4b1b78707456043f1502160f8f3e8cdec1ea391c790c2ed3",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/reciprocating-grate-4.webp",
+   "bytes": 24906,
+   "sha256": "54f379dcf01715286e200770578c9123695a37f16a0262c6131647b2d7e57ded",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/reciprocating-grate-fig-1.webp",
+   "bytes": 38202,
+   "sha256": "3ad60118aaa1c50cc100666c4499d03e24e8d546d2a39008da9d7bc8b1787c79",
+   "width": 1087,
+   "height": 768
+  },
+  {
+   "path": "assets/img/reciprocating-grate-fig-2.webp",
+   "bytes": 10468,
+   "sha256": "73f7ef096a352dc17690aa5243e93d8925c456c2d7d485c911f132869aadf6fc",
+   "width": 421,
+   "height": 167
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-1-card.webp",
+   "bytes": 35406,
+   "sha256": "880f3b964f5e7a9392fb35589ef99aa78c31ed065f2a0bd6c782747ae0750b3a",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-1.webp",
+   "bytes": 57676,
+   "sha256": "ea6ed7bde1e9e28d0f19cb2877ff7dfac8909a49bf64859a6d2933875c4ac06f",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-2.webp",
+   "bytes": 38038,
+   "sha256": "54b55953f15ea4da80833811d40fc17349d761571a23ab08c02b002f218f7877",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-3.webp",
+   "bytes": 55290,
+   "sha256": "fc65e115923d96ca18df55a72ee71922aaa4f225daa72a8abfd0a9384249c19a",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-4.webp",
+   "bytes": 42498,
+   "sha256": "71a6ac10be31732f0559621f15da2471ecd14d22ff9854db089dc13a73f0af0e",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-5.webp",
+   "bytes": 56132,
+   "sha256": "fc85d6a7d9c001c689a834eb46d090c8fa5055fa08ca9d6900bde32188766e32",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-drum-dryer-fig-1.webp",
+   "bytes": 19136,
+   "sha256": "6e3577dc7b09376eaeb733f1e88af7f9bf0935b53f564481f9efe01bc375bbea",
+   "width": 1200,
+   "height": 451
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-1-card.webp",
+   "bytes": 41240,
+   "sha256": "66bcc081ad96a8e8852d12ead538b226857ce94882bddfeb53ab5b29d84bb8c0",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-1.webp",
+   "bytes": 105524,
+   "sha256": "5d9d535624c127591dd0c3f97f582ac591817c666cc4bf2165eef086297b19e4",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-2.webp",
+   "bytes": 66302,
+   "sha256": "a4ddf6d5300f4af1119fd4c661f41f85d413dd53a43469b5f90fb665fec7b6dc",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-3.webp",
+   "bytes": 62722,
+   "sha256": "3c88b37520f3572c29e98a684114bc06dd38ed2288c9d294a51090c502df482b",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-4.webp",
+   "bytes": 75994,
+   "sha256": "f7d40cf5874c70e86af3d7fc7001419444032222dd9932a1bb068188071d4746",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-5.webp",
+   "bytes": 49746,
+   "sha256": "f4b4aa8c6a2f2913ef233a774056f58445447d1e08c8de158a5fb932f7a6b591",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/rotary-flash-dryer-fig-1.webp",
+   "bytes": 29258,
+   "sha256": "3b6b20f108ca87f613db98a4b11b3a8c55c4a3ff41462a7384cdb266b2d7579f",
+   "width": 1200,
+   "height": 611
+  },
+  {
+   "path": "assets/img/sacmi-a-century-old-international-industrial-group-visited-the-langxi-card.webp",
+   "bytes": 19596,
+   "sha256": "e7ee67e9dc3c363b9705d8610124c2924407a80c040f28144e3017677f722bd3",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/sacmi-a-century-old-international-industrial-group-visited-the-langxi.webp",
+   "bytes": 45664,
+   "sha256": "4990c0a9f5dca05f8aecb71961b0e552ebc143ecfcb16b8ab1b3e0bb5a3f68c9",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/scale-type-chain-grate-1-card.webp",
+   "bytes": 16046,
+   "sha256": "082e94cb53196f30fedcdcde2890f3b83ce68d8666b7bbdbe86d9758373c91b9",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/scale-type-chain-grate-1.webp",
+   "bytes": 18892,
+   "sha256": "f8d4fa982ad313cb9aaa4a0b95465be9d625afdbe432d32b36d0f0886819af33",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/scale-type-chain-grate-2.webp",
+   "bytes": 17822,
+   "sha256": "10f973b56c1858da6103845fd2c5d4a08597d49e726342025d0f7b5d8f9bcc41",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/scale-type-chain-grate-3.webp",
+   "bytes": 17868,
+   "sha256": "e9f34f582d69ca1a762af5f84c1c9b0e1e84f5bfd3220ad0526fb456006f8039",
+   "width": 449,
+   "height": 348
+  },
+  {
+   "path": "assets/img/scientific-research-equipment-xinpu-drying-and-the-school-card.webp",
+   "bytes": 29888,
+   "sha256": "2a6fdbdfb542ac8d2c0d333690135612840890f8419429522d40317c47d10994",
+   "width": 640,
+   "height": 360
+  },
+  {
+   "path": "assets/img/scientific-research-equipment-xinpu-drying-and-the-school.webp",
+   "bytes": 66608,
+   "sha256": "20b4f1413985b505f8f1dc5e2f2654ffe32263839314e52d8594a2c921c8d39e",
+   "width": 1040,
+   "height": 585
+  },
+  {
+   "path": "assets/img/selecting-the-appropriate-fuel-for-drying-equipment-card.webp",
+   "bytes": 54142,
+   "sha256": "cf9134cd2f2136d4f09dd9219da911cec0a49ff7bcf539cd7f2da04aec567cbc",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/selecting-the-appropriate-fuel-for-drying-equipment.webp",
+   "bytes": 95796,
+   "sha256": "8ebdf0c52f38037ab17c1728d8cde861c5a55d6813fa981b5baf753ec15a0f5f",
+   "width": 810,
+   "height": 607
+  },
+  {
+   "path": "assets/img/self-developed-spray-drying-technology-empowers-the-sodium-ion-card.webp",
+   "bytes": 51516,
+   "sha256": "fb3231d2dd397269cbe8b0528b41bff72b6ee0e10ef2c6867a37c1c4a234980c",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/self-developed-spray-drying-technology-empowers-the-sodium-ion.webp",
+   "bytes": 88548,
+   "sha256": "57417d542ee32687f2224f43704b63d3219c57b5bcc455aa4c6d855429a4ae56",
+   "width": 838,
+   "height": 629
+  },
+  {
+   "path": "assets/img/single-layer-belt-dryer-1-card.webp",
+   "bytes": 37628,
+   "sha256": "ee65daeeb8222ba26a65971931bfd868d0545f3ab967294e2a3bbb4d70212e86",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/single-layer-belt-dryer-1.webp",
+   "bytes": 60078,
+   "sha256": "efaa0be9da6e7e7eddaeb97d7d8760db684255b7895ca107ab2d819f4a911133",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/single-layer-belt-dryer-2.webp",
+   "bytes": 41822,
+   "sha256": "590ee9a5a7616a91d0ef1d414ec9aa9c69da376101ea22fa1c9a83ab8c86e965",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/single-layer-belt-dryer-3.webp",
+   "bytes": 51796,
+   "sha256": "fbd28ec8cd413d3ce67ce0cdc2d6df0c0625a7f82d6899c4573a178745450965",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/single-layer-belt-dryer-4.webp",
+   "bytes": 57426,
+   "sha256": "e5adf1768c0ceff4b3bc48b518c35ce52adec10137f941cc7bc046ffe57ae272",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/single-layer-belt-dryer-fig-1.webp",
+   "bytes": 21610,
+   "sha256": "5aee37f4de1f9861ab3ca46d7509f8ae4316a7d87968951449582256824e2f56",
+   "width": 782,
+   "height": 536
+  },
+  {
+   "path": "assets/img/single-line-annual-capacity-of-45-000-tons-xinpus-three-flash-rotary-card.webp",
+   "bytes": 81996,
+   "sha256": "00b4c9ca9c2ecc22a9e020649d89218a1620b2ba66f88237bbdd01c5aa09d9ba",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/single-line-annual-capacity-of-45-000-tons-xinpus-three-flash-rotary.webp",
+   "bytes": 119576,
+   "sha256": "0d6815039b01f30344762a2bac3f2531ec775a59f40becf9ce8c8766debf97fa",
+   "width": 727,
+   "height": 544
+  },
+  {
+   "path": "assets/img/spiral-vibration-dryer-1-card.webp",
+   "bytes": 9554,
+   "sha256": "de4663020c8ce159f1156998b83e9d821697d0bf4c09a6c4910db854e689c359",
+   "width": 640,
+   "height": 490
+  },
+  {
+   "path": "assets/img/spiral-vibration-dryer-1.webp",
+   "bytes": 16568,
+   "sha256": "c6e10e70ebefd3a29bd4a1f02c0a315e0f1106a688ef1fcc9dee13e6eb416009",
+   "width": 800,
+   "height": 612
+  },
+  {
+   "path": "assets/img/spiral-vibration-dryer-fig-1.webp",
+   "bytes": 13222,
+   "sha256": "5853bc808516a238d62c7ba198c276daafaaaa42e763dd40241199706b2de9c8",
+   "width": 704,
+   "height": 343
+  },
+  {
+   "path": "assets/img/spray-cooling-granulation-1-card.webp",
+   "bytes": 16118,
+   "sha256": "66439c151de6e4c1bea238dbeae3842bd8fb2049813c12df25a80f9d877193ba",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/spray-cooling-granulation-fig-1.webp",
+   "bytes": 56804,
+   "sha256": "e1146983969c8fb66231ecc56d46e0e4f0949d8330418108ebccfaf9c6890fb0",
+   "width": 1200,
+   "height": 762
+  },
+  {
+   "path": "assets/img/steady-growth-in-the-energy-storage-market-lithium-battery-spray-card.webp",
+   "bytes": 54786,
+   "sha256": "2efa9086b1b8c03b8942c46373a64d3c79170ddede6627709bffe29fbc2e41df",
+   "width": 640,
+   "height": 478
+  },
+  {
+   "path": "assets/img/steady-growth-in-the-energy-storage-market-lithium-battery-spray.webp",
+   "bytes": 142772,
+   "sha256": "624a45a91fb5cb6736e25f177ab936dd0c0bfe81ecf2a0acbfe1b7796cf3a790",
+   "width": 1200,
+   "height": 896
+  },
+  {
+   "path": "assets/img/the-9th-ev-battery-recycling-and-utilization-industry-forum-xinpu-card.webp",
+   "bytes": 40638,
+   "sha256": "f13bc3220669add108f2e1cdc5b87e1d9c15ea86ea3a65641b3897d6e65d6926",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/the-9th-ev-battery-recycling-and-utilization-industry-forum-xinpu.webp",
+   "bytes": 68880,
+   "sha256": "0fc3b97e7152473d083e3aeed62e7b1b17f740862407081d33199e609ea9bcd4",
+   "width": 794,
+   "height": 596
+  },
+  {
+   "path": "assets/img/vertical-fluidized-bed-dryer-1-card.webp",
+   "bytes": 24458,
+   "sha256": "0cc008cad37b458e9c04ab47ac57888f51b58bfc143b222e0823ce3d29219b0a",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/vertical-fluidized-bed-dryer-1.webp",
+   "bytes": 37484,
+   "sha256": "b09af3b98ba576a07195116e2b175a88b58319b91e672a9635db02ad4b6e07c4",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/vertical-fluidized-bed-dryer-2.webp",
+   "bytes": 20644,
+   "sha256": "ad5964fa53e6840381006965fe5573eabbe84281a388623523a8cce7697e528f",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/vertical-fluidized-bed-dryer-3.webp",
+   "bytes": 27942,
+   "sha256": "ff5ea367e2510fa6675dfe928f366e866656594b8c77a2f95424b64e65689558",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/vibrating-fluidized-bed-dryer-1-card.webp",
+   "bytes": 39576,
+   "sha256": "590a90bc1e76abbb5d8f58b8bb9057e5bae2948cb72ff893931d5b73df5bd70d",
+   "width": 640,
+   "height": 479
+  },
+  {
+   "path": "assets/img/vibrating-fluidized-bed-dryer-1.webp",
+   "bytes": 62604,
+   "sha256": "7b68cf49a0a0ca4323e6300b69c3dd3a73e3217243f4e5aabb8f7c7e7286de82",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/vibrating-fluidized-bed-dryer-2.webp",
+   "bytes": 64292,
+   "sha256": "6b8bfe24bfd5ea70baee0252bf5344c355648950da5ad29288a4ddbd0de5f3c7",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/vibrating-fluidized-bed-dryer-3.webp",
+   "bytes": 45006,
+   "sha256": "8bd3b294edcb9fa3c892745428d4162c8d1273b8ddc5d4bd0b25619a26fd00e4",
+   "width": 800,
+   "height": 599
+  },
+  {
+   "path": "assets/img/vibrating-fluidized-bed-dryer-fig-1.webp",
+   "bytes": 37632,
+   "sha256": "fd9eb02913c11eddf81ef1822f06686af0966aafffd77998ba1a91a5569faa0b",
+   "width": 1200,
+   "height": 439
+  },
+  {
+   "path": "assets/img/wanhua-chemical-customized-iron-phosphate-drying-calcination-line-card.webp",
+   "bytes": 59200,
+   "sha256": "c8d87f8c3d70e4996dba010b83c4fba9f92f7a53fda010b31067296b1cf7592e",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/wanhua-chemical-customized-iron-phosphate-drying-calcination-line-fig-1.webp",
+   "bytes": 233358,
+   "sha256": "e78aa5d0b2740685693bc4176ad844f9a72c9485f223629c41c87c4fc924fa5d",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/wanhua-chemical-customized-iron-phosphate-drying-calcination-line.webp",
+   "bytes": 97950,
+   "sha256": "1d6d9ea9e1fb93e4cd9f6fffacb3e2821eb22c221980ff8abd3fa2f8c643de3a",
+   "width": 810,
+   "height": 607
+  },
+  {
+   "path": "assets/img/waste-salt-recycling-rotary-kiln-card.webp",
+   "bytes": 44560,
+   "sha256": "9635a21d8dc985178a98e5db9ef3d7d29c2611ea50c83f726eb190dcae18c7ef",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/waste-salt-recycling-rotary-kiln.webp",
+   "bytes": 79552,
+   "sha256": "4ce2a3ce4e780cafc88c7a3d6edf7d75a32694082dde2758894cf8f08a73306b",
+   "width": 842,
+   "height": 632
+  },
+  {
+   "path": "assets/img/wechat-qr.png",
+   "bytes": 9789,
+   "sha256": "b1a364c12a53c5b625eeb1e60d528a054bd36417baa9a58099cee79ba12b3dd8",
+   "width": 400,
+   "height": 400
+  },
+  {
+   "path": "assets/img/what-precautions-should-be-taken-when-operating-drying-equipment-card.webp",
+   "bytes": 29350,
+   "sha256": "f816c77f72a0670083452593f0a20eafa8425d1335c802b110624ea15b11ddb2",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/what-precautions-should-be-taken-when-operating-drying-equipment.webp",
+   "bytes": 77950,
+   "sha256": "e7208394e392d29d421dcca54367494f0b1d57c554f9972ea492fe2f4eb9bdca",
+   "width": 1200,
+   "height": 900
+  },
+  {
+   "path": "assets/img/why-is-it-necessary-to-strengthen-the-maintenance-of-drying-equipment-card.webp",
+   "bytes": 51632,
+   "sha256": "34e17a2a3cbc1c45ff1c13a6b5469aa6adb646eead5401de0b010fe84048bdbc",
+   "width": 640,
+   "height": 429
+  },
+  {
+   "path": "assets/img/why-is-it-necessary-to-strengthen-the-maintenance-of-drying-equipment.webp",
+   "bytes": 140352,
+   "sha256": "a668b4e8141c9622e08c048862f5bec72aaad214f2f1a2e0c7fbd4b70b4835c1",
+   "width": 1200,
+   "height": 805
+  },
+  {
+   "path": "assets/img/xinpu-drying-delivered-a-large-scale-lithium-iron-phosphate-spray-card.webp",
+   "bytes": 59980,
+   "sha256": "4342b54a397e0010d454f4be96858a2a3a7ebcaf6371cd24964780f1315cd186",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/xinpu-drying-delivered-a-large-scale-lithium-iron-phosphate-spray-fig-2.webp",
+   "bytes": 124166,
+   "sha256": "088fb8a32c5f1022d9a85910df7f2900ccc2eda3597ad43275567930368534fa",
+   "width": 1080,
+   "height": 843
+  },
+  {
+   "path": "assets/img/xinpu-drying-delivered-a-large-scale-lithium-iron-phosphate-spray-fig-3.webp",
+   "bytes": 70358,
+   "sha256": "0bdde26904577fd99304d2dbca113db66c6890ff1d2842eb24cb241753d49bd7",
+   "width": 958,
+   "height": 744
+  },
+  {
+   "path": "assets/img/xinpu-drying-delivered-a-large-scale-lithium-iron-phosphate-spray-fig-4.webp",
+   "bytes": 79920,
+   "sha256": "5ffa3df53daa8872b800494df04ccbfb21c8d22324049f03941dfb119811612a",
+   "width": 1080,
+   "height": 338
+  },
+  {
+   "path": "assets/img/xinpu-drying-delivered-a-large-scale-lithium-iron-phosphate-spray.webp",
+   "bytes": 135506,
+   "sha256": "e2ccd4c52288f671b5181796947d3743cfa8a6ca80f1716bf746e32b304cf97e",
+   "width": 1040,
+   "height": 780
+  },
+  {
+   "path": "assets/img/xinpu-drying-rotary-kiln-equipment-delivery-for-ferric-phosphate-card.webp",
+   "bytes": 54092,
+   "sha256": "c095937c38b7ba46123f916cdce4450c2d044e61d5198ad87174a0a98d6c8528",
+   "width": 640,
+   "height": 480
+  },
+  {
+   "path": "assets/img/xinpu-drying-rotary-kiln-equipment-delivery-for-ferric-phosphate.webp",
+   "bytes": 96718,
+   "sha256": "0160f9219fd109425e2b86cde796763073fe39644c4f6eb0eca5985eca2bfc1d",
+   "width": 810,
+   "height": 607
+  }
+ ]
+}
