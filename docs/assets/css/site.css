@@ -421,8 +421,10 @@ html.js .hero-slide.is-active, html.js .hero-caption.is-active { opacity: 1; }
 .footer-col a:hover { color: #fff; text-decoration: underline; }
 .footer-contact li { display: grid; gap: 2px; }
 .contact-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
-.footer-qr img { width: 120px; height: 120px; border: 6px solid #fff; display: block; }
-.footer-qr p { margin-top: 10px; font-size: 12px; color: rgba(255, 255, 255, .6); }
+.footer-social .social-list { gap: 12px; }
+.footer-social .social-link { display: inline-flex; align-items: center; gap: 8px; }
+.footer-social .social-icon { width: 14px; height: 14px; opacity: .55; transition: opacity .2s, transform .2s; }
+.footer-social .social-link:hover .social-icon { opacity: 1; transform: translate(2px, -2px); }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: 13px; color: rgba(255, 255, 255, .6); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
 .footer-links a { color: rgba(255, 255, 255, .72); text-decoration: none; }
