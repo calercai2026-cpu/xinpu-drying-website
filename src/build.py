@@ -12,7 +12,7 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 
 import pages  # noqa: E402
 import pages_content  # noqa: E402
-from lib import BASE, BUILD_DATE, DOCS, news, products, redirects, solutions, write  # noqa: E402
+from lib import BASE, BUILD_DATE, DOCS, news, products, redirects, site, solutions, write  # noqa: E402
 
 ASSET_EXT = ('.webp', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.ico', '.woff2', '.woff', '.ttf')
 
@@ -109,6 +109,8 @@ def main():
     pages_content.llms_full_txt()
     pages_content.redirect_pages()
     write('.nojekyll', '')
+    if site.get('custom_domain'):
+        write('CNAME', site['custom_domain'] + '\n')
     manifest = write_manifest()
     print('asset manifest: %d files, %.1f MB' % (manifest['count'], manifest['total_bytes'] / 1048576))
     print('cleaned %d stale files' % removed)
