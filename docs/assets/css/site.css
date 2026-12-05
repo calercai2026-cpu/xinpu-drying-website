@@ -218,12 +218,20 @@ html.js .hero-slide.is-active, html.js .hero-caption.is-active { opacity: 1; }
 .check-list li { display: flex; align-items: flex-start; gap: 10px; font-size: 15px; color: var(--ink-2); }
 .check-list .icon { color: var(--green-700); margin-top: 3px; }
 .check-list--2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-.about-media { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
-.about-figure { margin: 0; border: 1px solid var(--line); overflow: hidden; }
-.about-figure:first-child { grid-column: 1 / -1; }
-.about-figure img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 16 / 10; }
-.about-figure:first-child img { aspect-ratio: 16 / 9; }
-.media-note { grid-column: 1 / -1; font-family: var(--font-mono); font-size: 12px; color: var(--steel); letter-spacing: .02em; }
+.about-media { display: grid; gap: 14px; }
+.about-carousel { border: 1px solid var(--line); background: var(--paper); overflow: hidden; }
+.about-carousel-slides { display: block; }
+.about-slide { margin: 0; }
+.about-slide:not(:first-child) { display: none; }
+.about-slide img { display: block; width: 100%; height: 100%; object-fit: cover; aspect-ratio: 4 / 3; }
+.about-carousel-dots { display: none; }
+html.js .about-carousel-slides { position: relative; aspect-ratio: 16 / 9; }
+html.js .about-slide { display: block; position: absolute; inset: 0; opacity: 0; transition: opacity .6s ease; }
+html.js .about-slide.is-active { opacity: 1; }
+html.js .about-carousel-dots { display: flex; gap: 6px; padding: 11px 14px; }
+.about-dot { width: 24px; height: 3px; padding: 0; border: 0; background: var(--line-2); cursor: pointer; transition: background .2s; }
+.about-dot.is-active { background: var(--green-500); }
+.media-note { font-family: var(--font-mono); font-size: 12px; color: var(--steel); letter-spacing: .02em; }
 
 /* 12. Advantages & process */
 .advantage { padding: 28px 24px; border: 1px solid rgba(255, 255, 255, .14); background: rgba(255, 255, 255, .03); }
