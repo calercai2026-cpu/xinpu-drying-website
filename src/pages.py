@@ -7,6 +7,8 @@ from lib import (ARTICLE_BY_SLUG, BASE, BUILD_DATE, CATEGORY_BY_SLUG, FEATURED_P
                  projects_by_industry, root_for, section_head, site, solutions, stats_grid, strip_tags, url, write)
 
 HOME_EQUIPMENT = [0, 1, 2, 3, 4, 5]
+# The equipment categories listed in the Equipment categories section of the products page.
+SHOWCASE_CATEGORIES = ['drying-equipment', 'calcination-equipment', 'closed-loop-drying', 'auxiliary-equipment']
 INDUSTRIES_SERVED = 'Lithium battery materials, catalyst, fluorochemical, environmental protection, chemical, pharmaceutical, food'
 
 
@@ -343,10 +345,15 @@ def history_page():
 
 # ------------------------------------------------------------------ products
 
+def showcase_categories():
+    """The categories shown as cards in the Equipment categories section."""
+    return [c for c in products['categories'] if c['slug'] in SHOWCASE_CATEGORIES]
+
+
 def products_index():
     root = root_for(1)
     cards = []
-    for c in products['categories']:
+    for c in showcase_categories():
         image = c['image'] if c.get('image') else PRODUCT_BY_SLUG['reciprocating-grate']['gallery'][0]
         cards.append('''<article class="card category-card">
   <a class="card-media" href="%s" tabindex="-1" aria-hidden="true">%s</a>
