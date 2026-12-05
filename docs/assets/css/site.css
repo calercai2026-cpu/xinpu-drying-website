@@ -234,6 +234,15 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
 .about-arrow--prev { left: 12px; }
 .about-arrow--next { right: 12px; }
 .media-note { font-family: var(--font-mono); font-size: 12px; color: var(--steel); letter-spacing: .02em; }
+.company-profile-section { background: var(--paper); }
+.company-profile { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); gap: 56px; align-items: center; }
+.company-profile-media { margin: 0; border: 1px solid var(--line); background: var(--mist); }
+.company-profile-media img { display: block; width: 100%; aspect-ratio: 460 / 549; object-fit: cover; }
+.company-profile-media figcaption { padding: 12px 16px; border-top: 1px solid var(--line); color: var(--steel); font-size: 13px; }
+.company-profile-copy { max-width: 72ch; }
+.company-profile-copy .section-head { margin-bottom: 24px; }
+.company-profile-copy p { color: var(--ink-2); }
+.company-profile-copy p + p { margin-top: 18px; }
 
 /* 12. Advantages & process */
 .advantage { padding: 28px 24px; border: 1px solid rgba(255, 255, 255, .14); background: rgba(255, 255, 255, .03); }
@@ -473,6 +482,7 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
   .nav-phone { display: flex; align-items: center; gap: 8px; color: #fff; font-family: var(--font-mono); text-decoration: none; }
   .lang-switch { color: rgba(255, 255, 255, .8); }
   .intro-grid, .about-grid, .product-top, .project-layout, .article-layout, .service-grid, .faq-layout, .contact-grid, .industry-head { grid-template-columns: minmax(0, 1fr); gap: 40px; }
+  .company-profile { grid-template-columns: minmax(0, 1fr); gap: 32px; }
   .project-side, .article-side { position: static; }
   .cta-inner { flex-direction: column; align-items: flex-start; }
   .section { padding: 72px 0; }

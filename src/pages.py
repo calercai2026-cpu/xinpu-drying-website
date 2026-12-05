@@ -206,11 +206,24 @@ def about_page():
         '<figure class="gallery-tile"><a href="%s">%s</a></figure>'
         % (esc(asset(root, img_url(e['image']))), img_tag(root, e['image'], 'Xinpu Drying manufacturing equipment %02d' % (i + 1)))
         for i, e in enumerate(equipment))
+    profile_paragraphs = ''.join('<p>%s</p>' % esc(t) for t in p['profile_paragraphs'])
     body = '''%s
 <section class="section">
   <div class="container">
     %s
     %s
+  </div>
+</section>
+<section class="section company-profile-section">
+  <div class="container company-profile">
+    <figure class="company-profile-media">
+      %s
+      <figcaption>%s</figcaption>
+    </figure>
+    <div class="company-profile-copy">
+      %s
+      %s
+    </div>
   </div>
 </section>
 <section class="section section--mist">
@@ -230,6 +243,10 @@ def about_page():
         page_head(root, [('Home', ''), ('About us', 'about/')], 'About us', p['title'], p['lead']),
         about_nav(root, 'about/'),
         stats_grid(site['about_stats'], 'stats stats--about'),
+        img_tag(root, p['profile_image'], p['profile_image_alt']),
+        esc(p['profile_image_caption']),
+        section_head('Company profile', p['profile_title'], p['profile_intro']),
+        profile_paragraphs,
         section_head('Facilities', p['equipment_title'], p['equipment_intro']),
         gallery,
         section_head('Qualifications', 'Certifications and licenses'),
