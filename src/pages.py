@@ -96,7 +96,7 @@ def home():
     cat_cards = []
     for slug in home_cats:
         c = CATEGORY_BY_SLUG[slug]
-        image = c['image'] if slug != 'non-standard-equipment' else PRODUCT_BY_SLUG['reciprocating-grate']['gallery'][0]
+        image = c['image'] if c.get('image') else PRODUCT_BY_SLUG['reciprocating-grate']['gallery'][0]
         count = len(c['products'])
         cat_cards.append('''<article class="card category-card">
   <a class="card-media" href="%s" tabindex="-1" aria-hidden="true">%s</a>
