@@ -109,7 +109,6 @@
   /* ---------- compact media carousel (home about section) ---------- */
   Array.prototype.forEach.call(doc.querySelectorAll('[data-carousel]'), function (root) {
     var slides = root.querySelectorAll('.about-slide');
-    var dots = root.querySelectorAll('.about-dot');
     var total = slides.length;
     if (total < 2) return;
     var index = 0;
@@ -119,10 +118,6 @@
       index = (next + total) % total;
       for (var i = 0; i < total; i++) {
         slides[i].classList.toggle('is-active', i === index);
-        if (dots[i]) {
-          dots[i].classList.toggle('is-active', i === index);
-          dots[i].setAttribute('aria-current', i === index ? 'true' : 'false');
-        }
       }
     };
     var stop = function () {
@@ -133,16 +128,10 @@
       if (still) return;
       timer = window.setInterval(function () { show(index + 1); }, 5000);
     };
-    Array.prototype.forEach.call(dots, function (dot) {
-      dot.addEventListener('click', function () {
-        show(parseInt(dot.getAttribute('data-goto'), 10) || 0);
-        start();
-      });
-    });
-    root.addEventListener('mouseenter', stop);
-    root.addEventListener('mouseleave', start);
-    root.addEventListener('focusin', stop);
-    root.addEventListener('focusout', start);
+    var prev = root.querySelector('[data-prev]');
+    var next = root.querySelector('[data-next]');
+    if (prev) prev.addEventListener('click', function () { show(index - 1); start(); });
+    if (next) next.addEventListener('click', function () { show(index + 1); start(); });
     doc.addEventListener('visibilitychange', function () {
       if (doc.hidden) { stop(); } else { start(); }
     });
