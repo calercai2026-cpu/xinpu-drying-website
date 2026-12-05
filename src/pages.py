@@ -390,7 +390,7 @@ def products_index():
 </section>
 %s''' % (
         page_head(root, [('Home', ''), ('Products', 'products/')], 'Products', 'Drying & Calcination Equipment',
-                  'Thirty equipment models across six categories, from laboratory spray dryers to 18 m drying towers and 100,000 t/y calcination lines.'),
+                  'Thirty equipment models across six categories, from laboratory spray dryers to an 18 m lithium-battery spray drying tower (130,000 t/y of black powder) and a 45,000 t/y ferric phosphate flash-drying and rotary kiln line.'),
         section_head('Categories', 'Equipment categories'),
         ''.join(cards),
         section_head('Index', 'All products', 'Every product page includes the working principle, performance characteristics, applications and technical specifications.'),
