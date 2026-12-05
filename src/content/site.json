@@ -23,6 +23,20 @@
     "office_map": "https://www.google.com/maps/search/?api=1&query=Bubugao+Plaza+Wujin+District+Changzhou",
     "factory_map": "https://www.google.com/maps/search/?api=1&query=Langxi+Industrial+Park+Anhui"
   },
+  "social": [
+    {
+      "name": "Facebook",
+      "url": "https://www.facebook.com/profile.php?id=61597307032521"
+    },
+    {
+      "name": "X",
+      "url": "https://x.com/calercai"
+    },
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@CalerCai"
+    }
+  ],
   "hero": {
     "slides": [
       {
