@@ -6,7 +6,9 @@ from lib import (ARTICLE_BY_SLUG, BASE, BUILD_DATE, CATEGORY_BY_SLUG, FEATURED_P
                  img_abs, layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
                  projects_by_industry, root_for, section_head, site, solutions, stats_grid, strip_tags, url, write)
 
-HOME_EQUIPMENT = [0, 1, 2, 3, 4, 5]
+HOME_EQUIPMENT = [0, 6, 13, 15, 17, 19]
+# One image per equipment type, following the order of the equipment showcase:
+# spray drying, rotary kiln, flash drying, fluidized bed, pneumatic drying, oven.
 # The equipment categories listed in the Equipment categories section of the products page.
 SHOWCASE_CATEGORIES = ['drying-equipment', 'calcination-equipment', 'closed-loop-drying', 'auxiliary-equipment']
 INDUSTRIES_SERVED = 'Lithium battery materials, catalyst, fluorochemical, environmental protection, chemical, pharmaceutical, food'
@@ -67,7 +69,7 @@ def home():
     about_slides = ''.join(
         '<figure class="about-slide%s">%s</figure>'
         % (' is-active' if n == 0 else '',
-           img_tag(root, equipment[i]['image'], 'Manufacturing equipment in the Xinpu Drying production base'))
+           img_tag(root, equipment[i]['image'], '%s in the Xinpu Drying production base' % equipment[i]['title']))
         for n, i in enumerate(HOME_EQUIPMENT))
     about_media = '''<div class="about-carousel" data-carousel aria-roledescription="carousel" aria-label="Manufacturing equipment at the Xinpu Drying production base">
       <div class="about-carousel-slides">%s</div>
@@ -206,7 +208,7 @@ def about_page():
         % (esc(s['title']), ''.join('<p>%s</p>' % esc(t) for t in s['paragraphs'])) for s in p['sections'])
     gallery = ''.join(
         '<figure class="gallery-tile"><a href="%s">%s</a></figure>'
-        % (esc(asset(root, img_url(e['image']))), img_tag(root, e['image'], 'Xinpu Drying manufacturing equipment %02d' % (i + 1)))
+        % (esc(asset(root, img_url(e['image']))), img_tag(root, e['image'], 'Xinpu Drying %s' % e['title']))
         for i, e in enumerate(equipment))
     profile_paragraphs = ''.join('<p>%s</p>' % esc(t) for t in p['profile_paragraphs'])
     body = '''%s
