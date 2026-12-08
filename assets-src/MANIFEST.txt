@@ -273,3 +273,4 @@ docs/assets/img/auxiliary-equipment-finned-radiator.jpg
 docs/assets/img/non-standard-equipment.jpg
 docs/assets/img/industry-catalyst.jpg
 docs/assets/img/industry-environmental-protection.jpg
+docs/assets/img/news/from-scale-to-process-control-large-spray-dryers-for-high-compaction-lfp-granulation-cover.webp
