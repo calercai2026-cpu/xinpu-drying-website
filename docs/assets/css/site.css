@@ -281,6 +281,7 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
 .showcase-tile { flex: 0 0 auto; width: clamp(220px, 23vw, 290px); margin: 0; border: 1px solid var(--line); background: #fff; scroll-snap-align: start; }
 .showcase-tile a { display: block; }
 .showcase-tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .4s ease; }
+.showcase-tile-media { display: block; width: 100%; aspect-ratio: 4 / 3; background-size: cover; background-position: center; background-color: var(--mist); }
 .showcase-tile:hover img { transform: scale(1.04); }
 .showcase-tile figcaption { padding: 12px 14px 14px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
 .showcase.is-enhanced .showcase-viewport { overflow-x: hidden; scroll-snap-type: none; touch-action: pan-y; }

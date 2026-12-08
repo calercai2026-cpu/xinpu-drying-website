@@ -156,7 +156,9 @@
     var settle = null;
     var pending = null;
 
-    /* copy the row on both sides so the loop wraps without a visible gap */
+    /* copy the row on both sides so the loop wraps without a visible gap.
+       the copies carry the picture as a background image, so the page keeps
+       one real <img> per item and no copy can hold back the load event. */
     var copies = function () {
       var fragment = doc.createDocumentFragment();
       tiles.forEach(function (tile) {
@@ -165,6 +167,13 @@
         Array.prototype.forEach.call(copy.querySelectorAll('a'), function (link) {
           link.setAttribute('tabindex', '-1');
         });
+        var img = copy.querySelector('img');
+        if (img) {
+          var media = doc.createElement('span');
+          media.className = 'showcase-tile-media';
+          media.style.backgroundImage = 'url("' + img.getAttribute('src') + '")';
+          img.parentNode.replaceChild(media, img);
+        }
         fragment.appendChild(copy);
       });
       return fragment;
