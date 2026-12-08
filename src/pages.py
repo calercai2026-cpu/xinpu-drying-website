@@ -207,8 +207,9 @@ def about_page():
         '<section class="prose-block"><h2>%s</h2>%s</section>'
         % (esc(s['title']), ''.join('<p>%s</p>' % esc(t) for t in s['paragraphs'])) for s in p['sections'])
     gallery = ''.join(
-        '<figure class="gallery-tile"><a href="%s">%s</a></figure>'
-        % (esc(asset(root, img_url(e['image']))), img_tag(root, e['image'], 'Xinpu Drying %s' % e['title']))
+        '<figure class="showcase-tile"><a href="%s">%s</a><figcaption>%s</figcaption></figure>'
+        % (esc(asset(root, img_url(e['image']))), img_tag(root, e['image'], 'Xinpu Drying %s' % e['title']),
+           esc(e['title']))
         for i, e in enumerate(equipment))
     profile_paragraphs = ''.join('<p>%s</p>' % esc(t) for t in p['profile_paragraphs'])
     body = '''%s
@@ -233,7 +234,13 @@ def about_page():
 <section class="section section--mist">
   <div class="container">
     %s
-    <div class="gallery-grid">%s</div>
+    <div class="showcase" data-showcase aria-roledescription="carousel" aria-label="Manufacturing equipment in the Xinpu Drying production base">
+      <div class="showcase-viewport" data-showcase-viewport>
+        <div class="showcase-track" data-showcase-track>%s</div>
+      </div>
+      <button type="button" class="showcase-arrow showcase-arrow--prev" data-showcase-prev aria-label="Previous equipment">%s</button>
+      <button type="button" class="showcase-arrow showcase-arrow--next" data-showcase-next aria-label="Next equipment">%s</button>
+    </div>
   </div>
 </section>
 <section class="section">
@@ -253,6 +260,8 @@ def about_page():
         profile_paragraphs,
         section_head('Facilities', p['equipment_title'], p['equipment_intro']),
         gallery,
+        icon('arrow', 'icon icon-sm flip'),
+        icon('arrow', 'icon icon-sm'),
         section_head('Qualifications', 'Certifications and licenses'),
         ''.join('<li>%s %s</li>' % (icon('check', 'icon icon-sm'), esc(c)) for c in site['certifications']),
         esc(url(root, 'about/honors/')),

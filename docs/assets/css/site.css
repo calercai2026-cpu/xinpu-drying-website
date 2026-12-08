@@ -273,10 +273,23 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
 .prose-block { max-width: 78ch; margin-bottom: 48px; }
 .prose-block h2 { margin-bottom: 18px; }
 .prose-block p { margin-bottom: 16px; color: var(--ink-2); }
-.gallery-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
-.gallery-tile { margin: 0; border: 1px solid var(--line); overflow: hidden; background: #fff; }
-.gallery-tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .4s ease; }
-.gallery-tile:hover img { transform: scale(1.04); }
+/* equipment showcase: one row that loops continuously */
+.showcase { position: relative; }
+.showcase-viewport { overflow-x: auto; overflow-y: hidden; scrollbar-width: none; -ms-overflow-style: none; scroll-snap-type: x proximity; }
+.showcase-viewport::-webkit-scrollbar { display: none; }
+.showcase-track { display: flex; gap: 16px; width: max-content; }
+.showcase-tile { flex: 0 0 auto; width: clamp(220px, 23vw, 290px); margin: 0; border: 1px solid var(--line); background: #fff; scroll-snap-align: start; }
+.showcase-tile a { display: block; }
+.showcase-tile img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; transition: transform .4s ease; }
+.showcase-tile:hover img { transform: scale(1.04); }
+.showcase-tile figcaption { padding: 12px 14px 14px; font-size: 13px; line-height: 1.45; color: var(--ink-2); }
+.showcase.is-enhanced .showcase-viewport { overflow-x: hidden; scroll-snap-type: none; touch-action: pan-y; }
+.showcase.is-enhanced .showcase-track { transition: transform .6s cubic-bezier(.4, 0, .2, 1); }
+.showcase-arrow { display: none; }
+html.js .showcase-arrow { position: absolute; top: 38%; z-index: 2; width: 40px; height: 40px; padding: 0; display: inline-flex; align-items: center; justify-content: center; border: 1px solid var(--line-2); border-radius: 50%; background: rgba(255, 255, 255, .94); color: var(--navy-900); cursor: pointer; box-shadow: var(--shadow); transition: background .2s, border-color .2s, color .2s; }
+html.js .showcase-arrow:hover { background: var(--navy-900); border-color: var(--navy-900); color: #fff; }
+html.js .showcase-arrow--prev { left: 12px; transform: translateY(-50%); }
+html.js .showcase-arrow--next { right: 12px; transform: translateY(-50%); }
 .honor-group { margin-bottom: 56px; }
 .honor-group h2 { margin-bottom: 24px; }
 .honor-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 20px; }
@@ -455,7 +468,7 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
   .process { grid-template-columns: repeat(3, minmax(0, 1fr)); row-gap: 32px; }
   .footer-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .header-phone { display: none; }
-  .gallery-grid, .honor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .honor-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .stats--about { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 
@@ -497,7 +510,10 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
   .container { padding: 0 16px; }
   .section { padding: 56px 0; }
   .grid { gap: 16px; }
-  .grid-2, .grid-3, .grid-4, .process, .gallery-grid, .honor-grid, .check-list--2, .stats--about { grid-template-columns: minmax(0, 1fr); }
+  .grid-2, .grid-3, .grid-4, .process, .honor-grid, .check-list--2, .stats--about { grid-template-columns: minmax(0, 1fr); }
+  html.js .showcase-arrow { width: 34px; height: 34px; }
+  html.js .showcase-arrow--prev { left: 6px; }
+  html.js .showcase-arrow--next { right: 6px; }
   .hero-slides { height: auto; aspect-ratio: 2 / 1; min-height: 0; margin-top: var(--header-h); }
   .hero-slide img { object-fit: cover; }
   .hero-bar { position: static; padding: 18px 0 20px; background: var(--navy-950); }
@@ -524,6 +540,7 @@ html.js .about-arrow:focus-visible { outline: 2px solid var(--green-500); outlin
   .hero-slide, .hero-caption { animation: none !important; }
   .hero-slide:not(:first-child), .hero-caption:not(:first-child) { display: none; }
   .card, .card-img, .btn { transition: none; }
+  .showcase.is-enhanced .showcase-track { transition: none; }
 }
 @media print {
   .site-header, .site-footer, .cta-band, .hero-controls, .subnav, .tabs { display: none; }

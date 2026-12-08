@@ -139,6 +139,153 @@
     start();
   });
 
+  /* ---------- equipment showcase: one row that loops ---------- */
+  Array.prototype.forEach.call(doc.querySelectorAll('[data-showcase]'), function (root) {
+    var viewport = root.querySelector('[data-showcase-viewport]');
+    var track = root.querySelector('[data-showcase-track]');
+    if (!viewport || !track) return;
+    var tiles = Array.prototype.slice.call(track.children);
+    var total = tiles.length;
+    if (total < 2) return;
+
+    var still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
+    var DURATION = 600;
+    var step = 0;
+    var pos = total;          /* the real tiles sit between index total and 2 * total */
+    var timer = null;
+    var settle = null;
+    var pending = null;
+
+    /* copy the row on both sides so the loop wraps without a visible gap */
+    var copies = function () {
+      var fragment = doc.createDocumentFragment();
+      tiles.forEach(function (tile) {
+        var copy = tile.cloneNode(true);
+        copy.setAttribute('aria-hidden', 'true');
+        Array.prototype.forEach.call(copy.querySelectorAll('a'), function (link) {
+          link.setAttribute('tabindex', '-1');
+        });
+        fragment.appendChild(copy);
+      });
+      return fragment;
+    };
+    track.insertBefore(copies(), track.firstChild);
+    track.appendChild(copies());
+    Array.prototype.forEach.call(track.querySelectorAll('img'), function (img) { img.draggable = false; });
+    root.classList.add('is-enhanced');
+
+    var setTransform = function (value) {
+      track.style.transform = 'translate3d(' + (-value * step) + 'px, 0, 0)';
+    };
+    var apply = function (value, animate) {
+      if (animate && !still) {
+        track.style.transition = '';
+        setTransform(value);
+      } else {
+        track.style.transition = 'none';
+        setTransform(value);
+        void track.offsetWidth;      /* flush, so the next change animates */
+      }
+    };
+    var measure = function () {
+      var first = track.children[0];
+      var second = track.children[1];
+      step = first && second ? (second.offsetLeft - first.offsetLeft) : (first ? first.offsetWidth : 0);
+      if (!step) step = 1;
+    };
+    var commit = function () {
+      if (settle) { window.clearTimeout(settle); settle = null; }
+      if (pending) { var done = pending; pending = null; done(); }
+    };
+    var animateTo = function (value, after) {
+      apply(value, true);
+      if (!after) return;
+      pending = after;
+      if (settle) window.clearTimeout(settle);
+      settle = window.setTimeout(function () { settle = null; commit(); }, DURATION + 80);
+    };
+    var move = function (dir) {
+      commit();
+      var target = pos + dir;
+      if (target >= total * 2) {
+        animateTo(total * 2, function () { pos = total; apply(pos, false); });
+      } else if (target < total) {
+        animateTo(total - 1, function () { pos = total * 2 - 1; apply(pos, false); });
+      } else {
+        pos = target;
+        apply(pos, true);
+      }
+    };
+
+    var stop = function () {
+      if (timer) { window.clearInterval(timer); timer = null; }
+    };
+    var start = function () {
+      stop();
+      if (still) return;
+      timer = window.setInterval(function () { move(1); }, 5000);
+    };
+
+    var prev = root.querySelector('[data-showcase-prev]');
+    var next = root.querySelector('[data-showcase-next]');
+    if (prev) prev.addEventListener('click', function () { move(-1); start(); });
+    if (next) next.addEventListener('click', function () { move(1); start(); });
+    root.addEventListener('keydown', function (event) {
+      if (event.key === 'ArrowLeft') { move(-1); start(); }
+      if (event.key === 'ArrowRight') { move(1); start(); }
+    });
+    root.addEventListener('mouseenter', stop);
+    root.addEventListener('mouseleave', start);
+    root.addEventListener('focusin', stop);
+    root.addEventListener('focusout', start);
+    doc.addEventListener('visibilitychange', function () {
+      if (doc.hidden) { stop(); } else { start(); }
+    });
+
+    /* drag to browse the row */
+    var dragging = false, moved = false, startX = 0, startPos = 0;
+    viewport.addEventListener('pointerdown', function (event) {
+      if (event.pointerType === 'mouse' && event.button !== 0) return;
+      dragging = true; moved = false; startX = event.clientX; startPos = pos;
+      if (viewport.setPointerCapture) viewport.setPointerCapture(event.pointerId);
+    });
+    viewport.addEventListener('pointermove', function (event) {
+      if (!dragging) return;
+      var delta = event.clientX - startX;
+      if (Math.abs(delta) > 4) moved = true;
+      var value = startPos - delta / step;
+      if (value < 0) value = 0;
+      if (value > total * 3 - 1) value = total * 3 - 1;
+      pos = value;
+      track.style.transition = 'none';
+      setTransform(pos);
+    });
+    var release = function () {
+      if (!dragging) return;
+      dragging = false;
+      var dragged = pos;
+      commit();
+      var rounded = Math.round(dragged);
+      var base = total + (((rounded - total) % total + total) % total);
+      apply(base + (rounded - dragged), false);
+      pos = base;
+      apply(base, true);
+    };
+    viewport.addEventListener('pointerup', release);
+    viewport.addEventListener('pointercancel', release);
+    viewport.addEventListener('click', function (event) {
+      if (moved) { event.preventDefault(); moved = false; }
+    }, true);
+    window.addEventListener('resize', function () {
+      measure();
+      apply(pos, false);
+    });
+
+    measure();
+    apply(pos, false);
+    start();
+  });
+
   /* ---------- product gallery ---------- */
   var gallery = doc.querySelector('[data-gallery]');
   if (gallery) {
