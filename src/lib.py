@@ -189,6 +189,21 @@ def icon(name, cls='icon'):
             % (cls, ICONS[name]))
 
 
+# solid brand marks for the footer social buttons
+BRAND_ICONS = {
+    'facebook': '<path d="M15.6 21v-7.5h2.5l.4-2.9h-2.9V8.8c0-.85.24-1.43 1.45-1.43h1.55V4.7c-.27-.04-1.19-.12-2.26-.12-2.24 0-3.77 1.36-3.77 3.87v2.15H9.9v2.9h2.68V21h3.02z"/>',
+    'x': '<path d="M18.24 2.25h3.31l-7.23 8.26 8.5 11.24h-6.66l-5.21-6.82-5.96 6.82H1.68l7.73-8.84L1.25 2.25h6.83l4.71 6.23 5.45-6.23zm-1.16 17.52h1.83L7.08 4.13H5.12l11.96 15.64z"/>',
+    'youtube': '<path d="M23.5 6.19a3.02 3.02 0 0 0-2.12-2.14C19.5 3.55 12 3.55 12 3.55s-7.5 0-9.38.5A3.02 3.02 0 0 0 .5 6.19C0 8.07 0 12 0 12s0 3.93.5 5.81a3.02 3.02 0 0 0 2.12 2.14c1.88.5 9.38.5 9.38.5s7.5 0 9.38-.5a3.02 3.02 0 0 0 2.12-2.14C24 15.93 24 12 24 12s0-3.93-.5-5.81zM9.55 15.57V8.43L15.82 12l-6.27 3.57z"/>',
+}
+
+
+def brand_icon(name, cls='icon'):
+    """A filled brand mark, drawn in currentColor."""
+    return ('<svg class="%s" viewBox="0 0 24 24" width="24" height="24" fill="currentColor" '
+            'aria-hidden="true" focusable="false">%s</svg>'
+            % (cls, BRAND_ICONS[name]))
+
+
 # ------------------------------------------------------------------ navigation
 
 def nav_items():
@@ -268,8 +283,10 @@ def footer(root):
             ('News', 'news/'), ('Service Support', 'service/'), ('Contact us', 'contact/')])
     emails = ''.join('<li><a href="mailto:%s">%s</a></li>' % (esc(e), esc(e)) for e in contact['emails'])
     social_links = ''.join(
-        '<li><a class="social-link" href="%s" target="_blank" rel="noopener noreferrer">%s%s</a></li>'
-        % (esc(s['url']), esc(s['name']), icon('external', 'icon social-icon'))
+        '<li><a class="social-link social-link--%s" href="%s" target="_blank" rel="noopener noreferrer" '
+        'aria-label="%s" title="%s">%s</a></li>'
+        % (esc(s['icon']), esc(s['url']), esc(s['name']), esc(s['name']),
+           brand_icon(s['icon'], 'icon social-icon'))
         for s in site.get('social', []))
     year = BUILD_DATE[:4]
     return '''<footer class="site-footer">

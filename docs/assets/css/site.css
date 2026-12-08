@@ -455,9 +455,13 @@ html.js .showcase-arrow--next { right: 12px; transform: translateY(-50%); }
 .footer-contact li { display: grid; gap: 2px; }
 .contact-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
 .footer-social .social-list { gap: 12px; }
-.footer-social .social-link { display: inline-flex; align-items: center; gap: 8px; }
-.footer-social .social-icon { width: 14px; height: 14px; opacity: .55; transition: opacity .2s, transform .2s; }
-.footer-social .social-link:hover .social-icon { opacity: 1; transform: translate(2px, -2px); }
+.footer-social .social-link { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .06); color: #fff; transition: transform .2s, background-color .2s, border-color .2s, box-shadow .2s; }
+.footer-social .social-link:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0, 0, 0, .28); }
+.footer-social .social-link:focus-visible { outline: 2px solid var(--green-500); outline-offset: 3px; }
+.footer-social .social-icon { width: 18px; height: 18px; }
+.footer-social .social-link--facebook { background: #1877f2; border-color: #1877f2; }
+.footer-social .social-link--x { background: #000; border-color: rgba(255, 255, 255, .28); }
+.footer-social .social-link--youtube { background: #ff0000; border-color: #ff0000; }
 .footer-bottom { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px; margin-top: 48px; padding-top: 24px; border-top: 1px solid rgba(255, 255, 255, .12); font-size: 13px; color: rgba(255, 255, 255, .6); }
 .footer-links { display: flex; flex-wrap: wrap; gap: 18px; }
 .footer-links a { color: rgba(255, 255, 255, .72); text-decoration: none; }

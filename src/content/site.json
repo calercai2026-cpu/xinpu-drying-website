@@ -26,14 +26,17 @@
   "social": [
     {
       "name": "Facebook",
+      "icon": "facebook",
       "url": "https://www.facebook.com/profile.php?id=61597307032521"
     },
     {
       "name": "X",
+      "icon": "x",
       "url": "https://x.com/calercai"
     },
     {
       "name": "YouTube",
+      "icon": "youtube",
       "url": "https://www.youtube.com/@CalerCai"
     }
   ],
