@@ -152,6 +152,7 @@
     var DURATION = 600;
     var step = 0;
     var pos = 0;            /* 0 .. total - 1 are the real items, total is the copy of the first */
+    var target = 0;         /* the position the row is moving to */
     var timer = null;
     var settle = null;
 
@@ -199,16 +200,20 @@
         void track.offsetWidth;      /* flush, so the next change animates */
       }
     };
+    /* step the row to the next position; several quick clicks keep counting */
     var move = function (dir) {
-      var target = pos + dir;
-      if (target > total) target = 0;
-      if (target < -1) target = total - 1;
       if (settle) { window.clearTimeout(settle); settle = null; }
+      if (target === total) { pos = 0; target = 0; apply(0, false); }        /* leave the copy for the real item */
+      else if (target === -1) { pos = total - 1; target = total - 1; apply(total - 1, false); }
+      var next = target + dir;
+      if (next > total) next = 0;
+      if (next < -1) next = total - 1;
+      target = next;
       apply(target, true);
       settle = window.setTimeout(function () {
         settle = null;
-        if (target === total) { pos = 0; apply(0, false); }        /* the copy is replaced by the real item */
-        else if (target === -1) { pos = total - 1; apply(total - 1, false); }
+        if (target === total) { pos = 0; target = 0; apply(0, false); }
+        else if (target === -1) { pos = total - 1; target = total - 1; apply(total - 1, false); }
         else pos = target;
       }, DURATION + 80);
     };
