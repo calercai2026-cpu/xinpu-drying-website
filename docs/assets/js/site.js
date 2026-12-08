@@ -151,79 +151,66 @@
     var still = !!(window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches);
     var DURATION = 600;
     var step = 0;
-    var pos = total;          /* the real tiles sit between index total and 2 * total */
+    var pos = 0;            /* 0 .. total - 1 are the real items, total is the copy of the first */
     var timer = null;
     var settle = null;
-    var pending = null;
 
-    /* copy the row on both sides so the loop wraps without a visible gap.
-       the copies carry the picture as a background image, so the page keeps
-       one real <img> per item and no copy can hold back the load event. */
-    var copies = function () {
-      var fragment = doc.createDocumentFragment();
-      tiles.forEach(function (tile) {
-        var copy = tile.cloneNode(true);
-        copy.setAttribute('aria-hidden', 'true');
-        Array.prototype.forEach.call(copy.querySelectorAll('a'), function (link) {
-          link.setAttribute('tabindex', '-1');
-        });
-        var img = copy.querySelector('img');
-        if (img) {
-          var media = doc.createElement('span');
-          media.className = 'showcase-tile-media';
-          media.style.backgroundImage = 'url("' + img.getAttribute('src') + '")';
-          img.parentNode.replaceChild(media, img);
-        }
-        fragment.appendChild(copy);
+    /* One copy on each side is enough to make the loop seamless. A copy of every
+       item would triple the width of the row, and a very wide row is expensive to
+       paint - the browser drops the resolution of a layer that is too large, which
+       smears the pictures. The copies carry the picture as a background image, so
+       the page keeps one real <img> per item and no copy holds back the load event. */
+    var copyOf = function (tile) {
+      var copy = tile.cloneNode(true);
+      copy.setAttribute('aria-hidden', 'true');
+      Array.prototype.forEach.call(copy.querySelectorAll('a'), function (link) {
+        link.setAttribute('tabindex', '-1');
       });
-      return fragment;
+      var img = copy.querySelector('img');
+      if (img) {
+        var media = doc.createElement('span');
+        media.className = 'showcase-tile-media';
+        media.style.backgroundImage = 'url("' + img.getAttribute('src') + '")';
+        img.parentNode.replaceChild(media, img);
+      }
+      return copy;
     };
-    track.insertBefore(copies(), track.firstChild);
-    track.appendChild(copies());
+    track.insertBefore(copyOf(tiles[total - 1]), track.firstChild);
+    track.appendChild(copyOf(tiles[0]));
     Array.prototype.forEach.call(track.querySelectorAll('img'), function (img) { img.draggable = false; });
     root.classList.add('is-enhanced');
 
-    var setTransform = function (value) {
-      track.style.transform = 'translate3d(' + (-value * step) + 'px, 0, 0)';
-    };
-    var apply = function (value, animate) {
-      if (animate && !still) {
-        track.style.transition = '';
-        setTransform(value);
-      } else {
-        track.style.transition = 'none';
-        setTransform(value);
-        void track.offsetWidth;      /* flush, so the next change animates */
-      }
-    };
     var measure = function () {
       var first = track.children[0];
       var second = track.children[1];
       step = first && second ? (second.offsetLeft - first.offsetLeft) : (first ? first.offsetWidth : 0);
       if (!step) step = 1;
     };
-    var commit = function () {
-      if (settle) { window.clearTimeout(settle); settle = null; }
-      if (pending) { var done = pending; pending = null; done(); }
-    };
-    var animateTo = function (value, after) {
-      apply(value, true);
-      if (!after) return;
-      pending = after;
-      if (settle) window.clearTimeout(settle);
-      settle = window.setTimeout(function () { settle = null; commit(); }, DURATION + 80);
+    /* position p: 0 .. total - 1 are the real items, total shows the copy of the
+       first item and -1 shows the copy of the last one. */
+    var offsetFor = function (p) { return -(p + 1) * step; };
+    var apply = function (p, animate) {
+      if (animate && !still) {
+        track.style.transition = '';
+        track.style.transform = 'translate3d(' + offsetFor(p) + 'px, 0, 0)';
+      } else {
+        track.style.transition = 'none';
+        track.style.transform = 'translate3d(' + offsetFor(p) + 'px, 0, 0)';
+        void track.offsetWidth;      /* flush, so the next change animates */
+      }
     };
     var move = function (dir) {
-      commit();
       var target = pos + dir;
-      if (target >= total * 2) {
-        animateTo(total * 2, function () { pos = total; apply(pos, false); });
-      } else if (target < total) {
-        animateTo(total - 1, function () { pos = total * 2 - 1; apply(pos, false); });
-      } else {
-        pos = target;
-        apply(pos, true);
-      }
+      if (target > total) target = 0;
+      if (target < -1) target = total - 1;
+      if (settle) { window.clearTimeout(settle); settle = null; }
+      apply(target, true);
+      settle = window.setTimeout(function () {
+        settle = null;
+        if (target === total) { pos = 0; apply(0, false); }        /* the copy is replaced by the real item */
+        else if (target === -1) { pos = total - 1; apply(total - 1, false); }
+        else pos = target;
+      }, DURATION + 80);
     };
 
     var stop = function () {
@@ -251,34 +238,32 @@
       if (doc.hidden) { stop(); } else { start(); }
     });
 
-    /* drag to browse the row */
-    var dragging = false, moved = false, startX = 0, startPos = 0;
+    /* drag to browse the row, one item at a time */
+    var dragging = false, moved = false, startX = 0, startOffset = 0;
     viewport.addEventListener('pointerdown', function (event) {
       if (event.pointerType === 'mouse' && event.button !== 0) return;
-      dragging = true; moved = false; startX = event.clientX; startPos = pos;
+      dragging = true; moved = false; startX = event.clientX; startOffset = offsetFor(pos);
       if (viewport.setPointerCapture) viewport.setPointerCapture(event.pointerId);
     });
     viewport.addEventListener('pointermove', function (event) {
       if (!dragging) return;
       var delta = event.clientX - startX;
       if (Math.abs(delta) > 4) moved = true;
-      var value = startPos - delta / step;
-      if (value < 0) value = 0;
-      if (value > total * 3 - 1) value = total * 3 - 1;
-      pos = value;
+      var value = startOffset + delta;
+      var low = offsetFor(pos + 1);
+      var high = offsetFor(pos - 1);
+      if (value < low) value = low;
+      if (value > high) value = high;
       track.style.transition = 'none';
-      setTransform(pos);
+      track.style.transform = 'translate3d(' + value + 'px, 0, 0)';
     });
-    var release = function () {
+    var release = function (event) {
       if (!dragging) return;
       dragging = false;
-      var dragged = pos;
-      commit();
-      var rounded = Math.round(dragged);
-      var base = total + (((rounded - total) % total + total) % total);
-      apply(base + (rounded - dragged), false);
-      pos = base;
-      apply(base, true);
+      var delta = event.clientX - startX;
+      if (delta < -step / 2) move(1);
+      else if (delta > step / 2) move(-1);
+      else apply(pos, true);
     };
     viewport.addEventListener('pointerup', release);
     viewport.addEventListener('pointercancel', release);
