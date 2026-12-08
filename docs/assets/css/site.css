@@ -454,8 +454,8 @@ html.js .showcase-arrow--next { right: 12px; transform: translateY(-50%); }
 .footer-col a:hover { color: #fff; text-decoration: underline; }
 .footer-contact li { display: grid; gap: 2px; }
 .contact-label { font-family: var(--font-mono); font-size: 11px; letter-spacing: .08em; text-transform: uppercase; color: rgba(255, 255, 255, .5); }
-.footer-social .social-list { gap: 12px; }
-.footer-social .social-link { display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .06); color: #fff; transition: transform .2s, background-color .2s, border-color .2s, box-shadow .2s; }
+.footer-social .social-list { display: flex; flex-direction: row; align-items: center; gap: 12px; }
+.footer-social .social-link { flex: none; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255, 255, 255, .16); background: rgba(255, 255, 255, .06); color: #fff; transition: transform .2s, background-color .2s, border-color .2s, box-shadow .2s; }
 .footer-social .social-link:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(0, 0, 0, .28); }
 .footer-social .social-link:focus-visible { outline: 2px solid var(--green-500); outline-offset: 3px; }
 .footer-social .social-icon { width: 18px; height: 18px; }
