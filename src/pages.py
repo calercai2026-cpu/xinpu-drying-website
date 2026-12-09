@@ -6,9 +6,15 @@ from lib import (ARTICLE_BY_SLUG, BASE, BUILD_DATE, CATEGORY_BY_SLUG, FEATURED_P
                  img_abs, layout, localize, news, news_card, org_jsonld, page_head, pages, product_card, products,
                  projects_by_industry, root_for, section_head, site, solutions, stats_grid, strip_tags, url, write)
 
-HOME_EQUIPMENT = [0, 6, 13, 15, 17, 19]
-# One image per equipment type, following the order of the equipment showcase:
-# spray drying, rotary kiln, flash drying, fluidized bed, pneumatic drying, oven.
+# The equipment showcase on the about page opens with the spray dryer cyclone
+# separator, the drum dryer with feed hopper, a rotary drum dryer and the flash
+# dryer cyclone separator, then continues through the rest of the list.
+# One image per equipment type for the home page carousel: spray drying, rotary kiln,
+# flash drying, fluidized bed, pneumatic drying, oven. The equipment is picked by
+# name, so reordering the showcase list cannot break this selection.
+HOME_EQUIPMENT = ['Spray drying tower', 'Rotary kiln', 'Flash dryer tower',
+                  'Continuous fluidized bed dryer', 'Pneumatic tube dryer system',
+                  'Hot air circulation drying oven']
 # The equipment categories listed in the Equipment categories section of the products page.
 SHOWCASE_CATEGORIES = ['drying-equipment', 'calcination-equipment', 'closed-loop-drying', 'auxiliary-equipment']
 INDUSTRIES_SERVED = 'Lithium battery materials, catalyst, fluorochemical, environmental protection, chemical, pharmaceutical, food'
@@ -66,11 +72,17 @@ def home():
                  stats_grid(site['stats'], 'stats stats--intro'))
 
     about = pages['about']
+    home_equipment = []
+    for name in HOME_EQUIPMENT:
+        found = [e for e in equipment if e['title'] == name]
+        if not found:
+            raise SystemExit('home carousel: no equipment titled %r' % name)
+        home_equipment.append(found[0])
     about_slides = ''.join(
         '<figure class="about-slide%s">%s</figure>'
         % (' is-active' if n == 0 else '',
-           img_tag(root, equipment[i]['image'], '%s in the Xinpu Drying production base' % equipment[i]['title']))
-        for n, i in enumerate(HOME_EQUIPMENT))
+           img_tag(root, e['image'], '%s in the Xinpu Drying production base' % e['title']))
+        for n, e in enumerate(home_equipment))
     about_media = '''<div class="about-carousel" data-carousel aria-roledescription="carousel" aria-label="Manufacturing equipment at the Xinpu Drying production base">
       <div class="about-carousel-slides">%s</div>
       <button type="button" class="about-arrow about-arrow--prev" data-prev aria-label="Previous image">%s</button>
