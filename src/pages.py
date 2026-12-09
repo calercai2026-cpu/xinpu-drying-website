@@ -108,7 +108,7 @@ def home():
         ''.join('<li>%s %s</li>' % (icon('check', 'icon icon-sm'), esc(c)) for c in site['certifications']),
         esc(url(root, 'about/')), about_media)
 
-    home_cats = ['drying-equipment', 'calcination-equipment', 'closed-loop-drying', 'non-standard-equipment']
+    home_cats = ['drying-equipment', 'calcination-equipment', 'closed-loop-drying']
     cat_cards = []
     for slug in home_cats:
         c = CATEGORY_BY_SLUG[slug]
@@ -128,7 +128,7 @@ def home():
     products_section = '''<section class="section section--mist">
   <div class="container">
     %s
-    <div class="grid grid-4">%s</div>
+    <div class="grid grid-3">%s</div>
     <h3 class="sub-head">Featured equipment</h3>
     <div class="grid grid-4">%s</div>
   </div>
