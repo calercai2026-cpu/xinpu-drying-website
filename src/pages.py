@@ -565,7 +565,7 @@ def product_detail(p):
     }
     return layout(title=p['meta_title'], description=p['meta_description'], path=path, depth=3, body=body,
                   active='products', og_image=img_abs(img_url(p['gallery'][0])),
-                  jsonld=[org_jsonld(), breadcrumb_jsonld(crumbs), product_ld])
+                  jsonld=[org_jsonld(), breadcrumb_jsonld(crumbs)])
 
 
 def media_w(original):
