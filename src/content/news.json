@@ -7,6 +7,7 @@
    "description": "Project deliveries, exhibitions, technology milestones and partnerships from Jiangsu Xinpu Drying Engineering Technology Co., Ltd.",
    "articles": [
     "gotion-morocco-16-lfp-spray-drying-systems",
+    "sichuan-mgl-lfp-spray-dryer-factory-inspection-langxi",
     "from-scale-to-process-control-large-spray-dryers-for-high-compaction-lfp-granulation",
     "scientific-research-equipment-xinpu-drying-and-the-school",
     "jiangsu-xinpu-drying-lithium-iron-phosphate-spray-drying-tower",
@@ -56,6 +57,20 @@
    "meta_description": "Xinpu prepares 16 customized LFP spray drying systems for Gotion High-Tech’s Morocco battery project, with rigorous factory inspections and phased delivery.",
    "source_url": "",
    "keywords": "LFP Spray Dryer, Lithium Iron Phosphate Spray Dryer, Battery Cathode Material Spray Drying, Gotion High-Tech Morocco, Large Diameter Spray Dryer, Lithium Battery Drying Equipment, Centrifugal Spray Dryer, LFP Production Line, Xinpu Drying"
+  },
+  {
+   "id": "48",
+   "slug": "sichuan-mgl-lfp-spray-dryer-factory-inspection-langxi",
+   "title": "Sichuan MGL Inspects LFP Spray Drying System at Xinpu’s Langxi Factory",
+   "category": "company-news",
+   "date": "2026-12-24",
+   "summary": "Sichuan MGL and Xinpu reviewed equipment quality against the technical agreement and planned shipment, on-site assembly and commissioning in Sichuan.",
+   "thumb": "assets/img/news/sichuan-mgl-lfp-spray-dryer-factory-inspection-langxi-cover.jpg",
+   "body_html": "<p>A delegation from Sichuan MGL visited Jiangsu Xinpu Drying Engineering Technology Co., Ltd.’s manufacturing base in Langxi for a factory acceptance inspection of a centrifugal spray drying system for lithium iron phosphate (LFP) cathode materials.</p>\n<p>The teams checked equipment quality against the project’s technical agreement and reviewed the delivery schedule. They also agreed on how to coordinate assembly once the equipment reaches the project site in Sichuan.</p>\n<h2>What the inspection covered</h2>\n<p>On the workshop floor, the delegation examined the drying tower, high-speed centrifugal atomizer, hot air ducts, powder collection and dust filtration equipment, and electrical controls. Inspectors checked the materials used in critical components, welds, polished surfaces and seals. They also reviewed measures to prevent powder buildup, the selection of instruments and sensors, and the logic behind the safety interlocks.</p>\n<h2>Designing for continuous LFP production</h2>\n<p>The system feeds slurry to the atomizer, dries the droplets in a stream of hot air and collects the powder in a bag filter. Multiple heat recovery stages capture energy from the exhaust air before discharge. The installation also includes supply and exhaust ducts, automated controls, steel platforms and a stack.</p>\n<p>Drying conditions influence particle shape, particle size distribution and loose bulk density. Xinpu’s project engineers explained four design choices for this application:</p>\n<ul><li><strong>Contamination control.</strong> The team specified a high standard of internal polishing and introduced controls to limit magnetic contaminants.</li>\n<li><strong>Powder flow.</strong> The tower geometry, cone angle and duct slopes work with programmable pneumatic knockers to reduce material buildup, wall deposits and scorching.</li>\n<li><strong>Energy recovery.</strong> The system recovers heat from the exhaust in several stages to reduce energy demand during continuous production.</li>\n<li><strong>Plant integration.</strong> The controls record process data, issue fault warnings and support role-based access and integration with the plant’s manufacturing execution system (MES).</li></ul>\n<h2>From factory inspection to site assembly</h2>\n<p>After the inspection, the teams reviewed packing, protection during transport and site readiness. They clarified responsibilities for positioning and assembling the equipment, connecting pipework and coordinating safety, quality and scheduling during installation.</p>\n<p>The commissioning plan covers individual equipment tests, integrated system trials and operator training before trials with material. Xinpu’s next step is to prepare the equipment for packing and shipment to Sichuan.</p>\n<p>Xinpu designs and manufactures both pilot lines and large-scale LFP spray drying towers. Its services extend from process design and fabrication through factory inspection, site installation, commissioning and ongoing maintenance.</p>\n<p><a href=\"../../contact/\">Contact Xinpu</a> to discuss an LFP spray drying project.</p>",
+   "body_images": [],
+   "meta_title": "LFP Spray Dryer Factory Inspection in Langxi | Xinpu Drying",
+   "meta_description": "Sichuan MGL inspected Xinpu’s LFP spray drying system in Langxi and reviewed plans for shipment, assembly and commissioning in Sichuan.",
+   "source_url": "https://www.jsxpdrying.com/article-item-59.html"
   },
   {
    "id": "46",
